@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T23:53:10.189Z",
+  "generatedAt": "2026-12-03T05:11:28.132Z",
   "tools": {
     "claude-code": {
       "name": "Claude Code",
@@ -8,8 +8,8 @@
       "install": "npm install -g @anthropic-ai/claude-code",
       "packages": {
         "npm": {
-          "@anthropic-ai/claude-code": "2.1.334",
-          "@anthropic-ai/claude-agent-sdk": "0.3.334",
+          "@anthropic-ai/claude-code": "2.1.335",
+          "@anthropic-ai/claude-agent-sdk": "0.3.335",
           "@anthropic-ai/sdk": "1.16.0"
         },
         "pypi": {
@@ -25,15 +25,15 @@
       "install": "npm install -g @openai/codex",
       "packages": {
         "npm": {
-          "@openai/codex": "0.172.0",
-          "@openai/codex-sdk": "0.172.0",
-          "openai": "7.67.0"
+          "@openai/codex": "0.173.0",
+          "@openai/codex-sdk": "0.173.0",
+          "openai": "7.68.0"
         },
         "pypi": {
-          "openai": "3.62.0"
+          "openai": "3.62.2"
         }
       },
-      "manifests": 200
+      "manifests": 198
     },
     "gemini-cli": {
       "name": "Gemini CLI",
@@ -41,8 +41,8 @@
       "install": "npm install -g @google/gemini-cli",
       "packages": {
         "npm": {
-          "@google/gemini-cli": "0.71.1",
-          "@google/genai": "3.6.1"
+          "@google/gemini-cli": "0.72.0",
+          "@google/genai": "3.7.0"
         }
       },
       "manifests": 12
@@ -53,7 +53,7 @@
       "install": "npm install -g @github/copilot",
       "packages": {
         "npm": {
-          "@github/copilot": "1.0.118"
+          "@github/copilot": "1.0.119"
         }
       },
       "manifests": 0
@@ -75,7 +75,7 @@
       "install": "npm install -g @qwen-code/qwen-code",
       "packages": {
         "npm": {
-          "@qwen-code/qwen-code": "0.29.1"
+          "@qwen-code/qwen-code": "0.29.3"
         }
       },
       "manifests": 63
@@ -176,7 +176,7 @@
       "install": "npm install -g @sourcegraph/amp",
       "packages": {
         "npm": {
-          "@sourcegraph/amp": "0.0.1796155247-ga8c9dc"
+          "@sourcegraph/amp": "0.0.1796270436-ge5665e"
         }
       },
       "manifests": 0
@@ -198,7 +198,7 @@
       "install": "npm install -g droid",
       "packages": {
         "npm": {
-          "droid": "1.24.0"
+          "droid": "1.26.0"
         }
       },
       "manifests": 0
@@ -220,7 +220,7 @@
       "install": "npm install -g @tencent-ai/codebuddy-code",
       "packages": {
         "npm": {
-          "@tencent-ai/codebuddy-code": "2.188.0"
+          "@tencent-ai/codebuddy-code": "2.188.1"
         }
       },
       "manifests": 0
@@ -231,7 +231,7 @@
       "install": "npm install -g @letta-ai/letta-code",
       "packages": {
         "npm": {
-          "@letta-ai/letta-code": "0.34.77"
+          "@letta-ai/letta-code": "0.34.82"
         }
       },
       "manifests": 2
@@ -268,7 +268,7 @@
         }
       },
       "manifests": 275,
-      "release": "v1.30.2"
+      "release": "v1.31.0"
     },
     "gptme": {
       "name": "gptme",
@@ -276,7 +276,7 @@
       "install": "pipx install gptme",
       "packages": {
         "pypi": {
-          "gptme": "0.38.0"
+          "gptme": "0.39.0"
         }
       },
       "manifests": 8
@@ -399,7 +399,7 @@
         ]
       },
       "anstream": {
-        "latest": "1.0.0",
+        "latest": "1.0.1",
         "usedBy": [
           "goose"
         ]
@@ -1059,6 +1059,7 @@
         "latest": "0.29.0",
         "usedBy": [
           "codex",
+          "goose",
           "mistral-vibe"
         ]
       },
@@ -1408,7 +1409,7 @@
         ]
       },
       "futures-lite": {
-        "latest": "2.6.1",
+        "latest": "2.7.0",
         "usedBy": [
           "zed"
         ]
@@ -1761,13 +1762,13 @@
         ]
       },
       "iroh": {
-        "latest": "1.5.0",
+        "latest": "1.6.0",
         "usedBy": [
           "goose"
         ]
       },
       "iroh-relay": {
-        "latest": "1.5.0",
+        "latest": "1.6.0",
         "usedBy": [
           "goose"
         ]
@@ -1799,7 +1800,7 @@
         ]
       },
       "jsonschema": {
-        "latest": "0.64.0",
+        "latest": "0.64.1",
         "usedBy": [
           "goose",
           "mistral-vibe",
@@ -1896,7 +1897,7 @@
         ]
       },
       "livekit": {
-        "latest": "0.12.1",
+        "latest": "0.12.2",
         "usedBy": [
           "zed"
         ]
@@ -2267,7 +2268,7 @@
         ]
       },
       "octocrab": {
-        "latest": "0.54.9",
+        "latest": "0.55.0",
         "usedBy": [
           "zed"
         ]
@@ -2765,6 +2766,12 @@
           "goose"
         ]
       },
+      "ref-cast": {
+        "latest": "1.0.27",
+        "usedBy": [
+          "codex"
+        ]
+      },
       "regex": {
         "latest": "1.13.2",
         "usedBy": [
@@ -2829,7 +2836,7 @@
         ]
       },
       "rmcp": {
-        "latest": "3.12.0",
+        "latest": "3.12.1",
         "usedBy": [
           "codex",
           "goose",
@@ -2894,7 +2901,7 @@
         ]
       },
       "rustls": {
-        "latest": "0.23.46",
+        "latest": "0.23.47",
         "usedBy": [
           "codex",
           "goose",
@@ -2972,7 +2979,7 @@
         ]
       },
       "screencapturekit": {
-        "latest": "12.0.0",
+        "latest": "12.0.1",
         "usedBy": [
           "qwen-code"
         ]
@@ -3539,7 +3546,8 @@
       "textwrap": {
         "latest": "0.16.4",
         "usedBy": [
-          "codex"
+          "codex",
+          "goose"
         ]
       },
       "thiserror": {
@@ -4094,6 +4102,12 @@
           "zed"
         ]
       },
+      "unicode-general-category": {
+        "latest": "1.1.0",
+        "usedBy": [
+          "codex"
+        ]
+      },
       "unicode-linebreak": {
         "latest": "0.1.5",
         "usedBy": [
@@ -4202,7 +4216,7 @@
         ]
       },
       "v8": {
-        "latest": "152.2.0",
+        "latest": "158.0.0",
         "usedBy": [
           "codex"
         ]
@@ -4270,13 +4284,13 @@
         ]
       },
       "wasm-encoder": {
-        "latest": "0.263.0",
+        "latest": "0.264.0",
         "usedBy": [
           "zed"
         ]
       },
       "wasmparser": {
-        "latest": "0.263.0",
+        "latest": "0.264.0",
         "usedBy": [
           "zed"
         ]
@@ -4465,7 +4479,7 @@
         ]
       },
       "wit-bindgen": {
-        "latest": "0.63.0",
+        "latest": "0.64.0",
         "usedBy": [
           "zed"
         ]
@@ -4571,7 +4585,7 @@
         ]
       },
       "charm.land/catwalk/v3": {
-        "latest": "v3.4.14",
+        "latest": "v3.5.0",
         "usedBy": [
           "crush"
         ]
@@ -4715,7 +4729,7 @@
         ]
       },
       "github.com/aws/aws-sdk-go-v2/config": {
-        "latest": "v1.33.25",
+        "latest": "v1.33.26",
         "usedBy": [
           "crush"
         ]
@@ -5015,7 +5029,7 @@
         ]
       },
       "github.com/go-git/go-git/v5": {
-        "latest": "v5.19.3",
+        "latest": "v5.19.4",
         "usedBy": [
           "crush"
         ]
@@ -5105,7 +5119,7 @@
         ]
       },
       "github.com/googleapis/gax-go/v2": {
-        "latest": "v2.27.0",
+        "latest": "v2.27.1",
         "usedBy": [
           "crush"
         ]
@@ -5417,7 +5431,7 @@
         ]
       },
       "github.com/sourcegraph/jsonrpc2": {
-        "latest": "v0.2.3",
+        "latest": "v0.2.5",
         "usedBy": [
           "crush"
         ]
@@ -5435,7 +5449,7 @@
         ]
       },
       "github.com/standard-webhooks/standard-webhooks/libraries": {
-        "latest": "v1.3.0",
+        "latest": "v1.4.1",
         "usedBy": [
           "crush"
         ]
@@ -5609,7 +5623,7 @@
         ]
       },
       "golang.org/x/mobile": {
-        "latest": "v0.0.0-20261117202452-47699113848a",
+        "latest": "v0.0.0-20261202152028-1141fba19917",
         "usedBy": [
           "crush"
         ]
@@ -5663,13 +5677,13 @@
         ]
       },
       "google.golang.org/genai": {
-        "latest": "v1.79.1",
+        "latest": "v1.80.0",
         "usedBy": [
           "crush"
         ]
       },
       "google.golang.org/genproto/googleapis/rpc": {
-        "latest": "v0.0.0-20261201194521-28d205f37f71",
+        "latest": "v0.0.0-20261202194610-22e8acf14972",
         "usedBy": [
           "crush"
         ]
@@ -5792,7 +5806,7 @@
         ]
       },
       "@ai-sdk/amazon-bedrock": {
-        "latest": "5.0.152",
+        "latest": "5.0.153",
         "usedBy": [
           "cline",
           "kilo-code"
@@ -5808,7 +5822,7 @@
         ]
       },
       "@ai-sdk/azure": {
-        "latest": "4.0.135",
+        "latest": "4.0.136",
         "usedBy": [
           "kilo-code"
         ]
@@ -5826,7 +5840,7 @@
         ]
       },
       "@ai-sdk/deepinfra": {
-        "latest": "3.0.99",
+        "latest": "3.0.100",
         "usedBy": [
           "kilo-code"
         ]
@@ -5838,7 +5852,7 @@
         ]
       },
       "@ai-sdk/gateway": {
-        "latest": "4.0.160",
+        "latest": "4.0.161",
         "usedBy": [
           "cline",
           "kilo-code"
@@ -5853,7 +5867,7 @@
         ]
       },
       "@ai-sdk/google-vertex": {
-        "latest": "5.0.151",
+        "latest": "5.0.152",
         "usedBy": [
           "cline",
           "kilo-code"
@@ -5879,7 +5893,7 @@
         ]
       },
       "@ai-sdk/openai": {
-        "latest": "4.0.127",
+        "latest": "4.0.128",
         "usedBy": [
           "cline",
           "continue",
@@ -5918,13 +5932,13 @@
         ]
       },
       "@ai-sdk/react": {
-        "latest": "4.0.192",
+        "latest": "4.0.193",
         "usedBy": [
           "codex"
         ]
       },
       "@ai-sdk/togetherai": {
-        "latest": "3.0.100",
+        "latest": "3.0.101",
         "usedBy": [
           "kilo-code"
         ]
@@ -5936,7 +5950,7 @@
         ]
       },
       "@ai-sdk/xai": {
-        "latest": "5.0.54",
+        "latest": "5.0.55",
         "usedBy": [
           "continue",
           "grok-cli",
@@ -5955,8 +5969,20 @@
           "amp"
         ]
       },
+      "@anomaly/tear": {
+        "latest": "0.1.0",
+        "usedBy": [
+          "opencode"
+        ]
+      },
+      "@anomaly/tear-browser": {
+        "latest": "0.1.0",
+        "usedBy": [
+          "opencode"
+        ]
+      },
       "@anthropic-ai/claude-agent-sdk": {
-        "latest": "0.3.334",
+        "latest": "0.3.335",
         "usedBy": [
           "github-copilot",
           "opencode"
@@ -6004,7 +6030,7 @@
         ]
       },
       "@aws-sdk/client-bedrock-runtime": {
-        "latest": "3.1183.0",
+        "latest": "3.1184.0",
         "usedBy": [
           "claude-code",
           "cline",
@@ -6013,13 +6039,13 @@
         ]
       },
       "@aws-sdk/client-s3": {
-        "latest": "3.1183.0",
+        "latest": "3.1184.0",
         "usedBy": [
           "kilo-code"
         ]
       },
       "@aws-sdk/client-sagemaker-runtime": {
-        "latest": "3.1183.0",
+        "latest": "3.1184.0",
         "usedBy": [
           "continue"
         ]
@@ -6037,7 +6063,7 @@
         ]
       },
       "@aws-sdk/credential-providers": {
-        "latest": "3.1183.0",
+        "latest": "3.1184.0",
         "usedBy": [
           "claude-code",
           "cline",
@@ -6065,13 +6091,13 @@
         ]
       },
       "@azure/msal-node": {
-        "latest": "7.2.3",
+        "latest": "7.2.4",
         "usedBy": [
           "github-copilot"
         ]
       },
       "@babel/core": {
-        "latest": "8.1.4",
+        "latest": "8.1.5",
         "usedBy": [
           "codex",
           "kilo-code",
@@ -6079,21 +6105,21 @@
         ]
       },
       "@babel/preset-env": {
-        "latest": "8.1.4",
+        "latest": "8.1.5",
         "usedBy": [
           "codex",
           "continue"
         ]
       },
       "@babel/preset-typescript": {
-        "latest": "8.0.7",
+        "latest": "8.1.5",
         "usedBy": [
           "codex",
           "kilo-code"
         ]
       },
       "@babel/runtime": {
-        "latest": "8.1.4",
+        "latest": "8.1.5",
         "usedBy": [
           "qwen-code"
         ]
@@ -6359,7 +6385,7 @@
         ]
       },
       "@daytonaio/sdk": {
-        "latest": "0.234.1",
+        "latest": "0.234.2",
         "usedBy": [
           "openai-agents"
         ]
@@ -6449,35 +6475,34 @@
         ]
       },
       "@effect/opentelemetry": {
-        "latest": "4.1.7",
+        "latest": "4.2.0",
         "usedBy": [
-          "kilo-code",
-          "opencode"
+          "kilo-code"
         ]
       },
       "@effect/platform-node": {
-        "latest": "4.1.7",
+        "latest": "4.2.0",
         "usedBy": [
           "kilo-code",
           "opencode"
         ]
       },
       "@effect/platform-node-shared": {
-        "latest": "4.1.7",
+        "latest": "4.2.0",
         "usedBy": [
           "kilo-code",
           "opencode"
         ]
       },
       "@effect/sql-sqlite-bun": {
-        "latest": "4.1.7",
+        "latest": "4.2.0",
         "usedBy": [
           "kilo-code",
           "opencode"
         ]
       },
       "@effect/sql-sqlite-node": {
-        "latest": "4.1.7",
+        "latest": "4.2.0",
         "usedBy": [
           "opencode"
         ]
@@ -6702,7 +6727,7 @@
         ]
       },
       "@github/copilot": {
-        "latest": "1.0.118",
+        "latest": "1.0.119",
         "usedBy": [
           "github-copilot"
         ]
@@ -6762,7 +6787,7 @@
         ]
       },
       "@google/genai": {
-        "latest": "3.6.1",
+        "latest": "3.7.0",
         "usedBy": [
           "cline",
           "continue",
@@ -7355,7 +7380,7 @@
         ]
       },
       "@openai/codex-sdk": {
-        "latest": "0.172.0",
+        "latest": "0.173.0",
         "usedBy": [
           "openai-agents"
         ]
@@ -7427,7 +7452,7 @@
         ]
       },
       "@openhands/typescript-client": {
-        "latest": "1.65.0",
+        "latest": "1.66.0",
         "usedBy": [
           "openhands"
         ]
@@ -7448,7 +7473,6 @@
           "gemini-cli",
           "github-copilot",
           "kilo-code",
-          "opencode",
           "qwen-code"
         ]
       },
@@ -7458,20 +7482,18 @@
           "cline",
           "gemini-cli",
           "github-copilot",
-          "opencode",
           "qwen-code"
         ]
       },
       "@opentelemetry/context-async-hooks": {
-        "latest": "3.1.1",
+        "latest": "3.1.2",
         "usedBy": [
           "claude-code",
-          "kilo-code",
-          "opencode"
+          "kilo-code"
         ]
       },
       "@opentelemetry/core": {
-        "latest": "3.1.1",
+        "latest": "3.1.2",
         "usedBy": [
           "claude-code",
           "cline",
@@ -7480,7 +7502,7 @@
         ]
       },
       "@opentelemetry/exporter-logs-otlp-grpc": {
-        "latest": "0.301.2",
+        "latest": "0.302.0",
         "usedBy": [
           "cline",
           "gemini-cli",
@@ -7489,7 +7511,7 @@
         ]
       },
       "@opentelemetry/exporter-logs-otlp-http": {
-        "latest": "0.301.2",
+        "latest": "0.302.0",
         "usedBy": [
           "cline",
           "gemini-cli",
@@ -7498,13 +7520,13 @@
         ]
       },
       "@opentelemetry/exporter-logs-otlp-proto": {
-        "latest": "0.301.2",
+        "latest": "0.302.0",
         "usedBy": [
           "cline"
         ]
       },
       "@opentelemetry/exporter-metrics-otlp-grpc": {
-        "latest": "0.301.2",
+        "latest": "0.302.0",
         "usedBy": [
           "cline",
           "continue",
@@ -7514,7 +7536,7 @@
         ]
       },
       "@opentelemetry/exporter-metrics-otlp-http": {
-        "latest": "0.301.2",
+        "latest": "0.302.0",
         "usedBy": [
           "cline",
           "continue",
@@ -7524,13 +7546,13 @@
         ]
       },
       "@opentelemetry/exporter-metrics-otlp-proto": {
-        "latest": "0.301.2",
+        "latest": "0.302.0",
         "usedBy": [
           "cline"
         ]
       },
       "@opentelemetry/exporter-trace-otlp-grpc": {
-        "latest": "0.301.2",
+        "latest": "0.302.0",
         "usedBy": [
           "cline",
           "gemini-cli",
@@ -7539,18 +7561,17 @@
         ]
       },
       "@opentelemetry/exporter-trace-otlp-http": {
-        "latest": "0.301.2",
+        "latest": "0.302.0",
         "usedBy": [
           "cline",
           "gemini-cli",
           "github-copilot",
           "kilo-code",
-          "opencode",
           "qwen-code"
         ]
       },
       "@opentelemetry/exporter-trace-otlp-proto": {
-        "latest": "0.301.2",
+        "latest": "0.302.0",
         "usedBy": [
           "cline"
         ]
@@ -7562,7 +7583,7 @@
         ]
       },
       "@opentelemetry/instrumentation-http": {
-        "latest": "0.301.2",
+        "latest": "0.302.0",
         "usedBy": [
           "continue",
           "gemini-cli",
@@ -7576,45 +7597,42 @@
         ]
       },
       "@opentelemetry/otlp-exporter-base": {
-        "latest": "0.301.2",
+        "latest": "0.302.0",
         "usedBy": [
           "gemini-cli",
           "qwen-code"
         ]
       },
       "@opentelemetry/resources": {
-        "latest": "3.1.1",
+        "latest": "3.1.2",
         "usedBy": [
           "cline",
           "continue",
           "gemini-cli",
           "github-copilot",
-          "opencode",
           "qwen-code"
         ]
       },
       "@opentelemetry/sdk-logs": {
-        "latest": "3.1.1",
+        "latest": "3.1.2",
         "usedBy": [
           "cline",
           "gemini-cli",
           "github-copilot",
-          "opencode",
           "qwen-code"
         ]
       },
       "@opentelemetry/sdk-metrics": {
-        "latest": "3.1.1",
+        "latest": "3.1.2",
         "usedBy": [
           "cline",
           "gemini-cli",
           "github-copilot",
-          "opencode",
           "qwen-code"
         ]
       },
       "@opentelemetry/sdk-node": {
-        "latest": "0.301.2",
+        "latest": "0.302.0",
         "usedBy": [
           "continue",
           "gemini-cli",
@@ -7622,7 +7640,7 @@
         ]
       },
       "@opentelemetry/sdk-trace": {
-        "latest": "3.1.1",
+        "latest": "3.1.2",
         "usedBy": [
           "gemini-cli"
         ]
@@ -7633,8 +7651,7 @@
           "claude-code",
           "cline",
           "gemini-cli",
-          "kilo-code",
-          "opencode"
+          "kilo-code"
         ]
       },
       "@opentelemetry/sdk-trace-node": {
@@ -7644,7 +7661,6 @@
           "gemini-cli",
           "github-copilot",
           "kilo-code",
-          "opencode",
           "qwen-code"
         ]
       },
@@ -7721,7 +7737,7 @@
         ]
       },
       "@paper-design/shaders-react": {
-        "latest": "0.0.83",
+        "latest": "0.0.84",
         "usedBy": [
           "cline"
         ]
@@ -8048,7 +8064,7 @@
         ]
       },
       "@rive-app/react-webgl2": {
-        "latest": "4.41.0",
+        "latest": "4.42.0",
         "usedBy": [
           "cline"
         ]
@@ -8066,19 +8082,19 @@
         ]
       },
       "@rollup/rollup-linux-arm64-gnu": {
-        "latest": "4.69.2",
+        "latest": "4.69.3",
         "usedBy": [
           "cline"
         ]
       },
       "@rollup/rollup-linux-x64-gnu": {
-        "latest": "4.69.2",
+        "latest": "4.69.3",
         "usedBy": [
           "cline"
         ]
       },
       "@rollup/rollup-win32-x64-msvc": {
-        "latest": "4.69.2",
+        "latest": "4.69.3",
         "usedBy": [
           "cline"
         ]
@@ -8168,13 +8184,13 @@
         ]
       },
       "@sentry/solid": {
-        "latest": "11.22.0",
+        "latest": "11.23.0",
         "usedBy": [
           "opencode"
         ]
       },
       "@sentry/vite-plugin": {
-        "latest": "11.22.0",
+        "latest": "11.23.0",
         "usedBy": [
           "opencode"
         ]
@@ -8419,14 +8435,14 @@
         ]
       },
       "@storybook/addon-a11y": {
-        "latest": "11.0.0",
+        "latest": "11.0.1",
         "usedBy": [
           "cline",
           "kilo-code"
         ]
       },
       "@storybook/addon-docs": {
-        "latest": "11.0.0",
+        "latest": "11.0.1",
         "usedBy": [
           "cline",
           "kilo-code"
@@ -8445,7 +8461,7 @@
         ]
       },
       "@storybook/addon-themes": {
-        "latest": "11.0.0",
+        "latest": "11.0.1",
         "usedBy": [
           "kilo-code"
         ]
@@ -8457,7 +8473,7 @@
         ]
       },
       "@storybook/react-vite": {
-        "latest": "11.0.0",
+        "latest": "11.0.1",
         "usedBy": [
           "cline"
         ]
@@ -8707,7 +8723,7 @@
         ]
       },
       "@testing-library/user-event": {
-        "latest": "14.6.13",
+        "latest": "14.6.14",
         "usedBy": [
           "cline",
           "continue",
@@ -9670,7 +9686,7 @@
         ]
       },
       "@vitejs/plugin-react": {
-        "latest": "6.3.0",
+        "latest": "6.3.1",
         "usedBy": [
           "goose",
           "qwen-code"
@@ -9989,7 +10005,7 @@
         ]
       },
       "ai": {
-        "latest": "7.0.187",
+        "latest": "7.0.188",
         "usedBy": [
           "cline",
           "codex",
@@ -10134,7 +10150,7 @@
         ]
       },
       "axios": {
-        "latest": "1.21.1",
+        "latest": "1.22.0",
         "usedBy": [
           "cline",
           "continue",
@@ -10297,7 +10313,7 @@
         ]
       },
       "chrome-devtools-mcp": {
-        "latest": "1.14.0",
+        "latest": "1.15.0",
         "usedBy": [
           "gemini-cli"
         ]
@@ -10309,7 +10325,7 @@
         ]
       },
       "chromium-bidi": {
-        "latest": "160.0.8195-7",
+        "latest": "160.0.8195-13",
         "usedBy": [
           "kilo-code"
         ]
@@ -10434,7 +10450,7 @@
         ]
       },
       "concurrently": {
-        "latest": "10.0.7",
+        "latest": "10.1.0",
         "usedBy": [
           "continue"
         ]
@@ -10578,7 +10594,7 @@
         ]
       },
       "devtools-protocol": {
-        "latest": "0.0.1758431",
+        "latest": "0.0.1761130",
         "usedBy": [
           "opencode"
         ]
@@ -10634,7 +10650,7 @@
         ]
       },
       "dompurify": {
-        "latest": "3.5.0",
+        "latest": "3.5.1",
         "usedBy": [
           "cline",
           "continue",
@@ -10717,14 +10733,14 @@
         ]
       },
       "effect": {
-        "latest": "4.1.7",
+        "latest": "4.2.0",
         "usedBy": [
           "kilo-code",
           "opencode"
         ]
       },
       "electron": {
-        "latest": "45.5.0",
+        "latest": "45.6.0",
         "usedBy": [
           "github-copilot",
           "goose",
@@ -11887,7 +11903,7 @@
         ]
       },
       "lighthouse": {
-        "latest": "13.6.0",
+        "latest": "13.7.0",
         "usedBy": [
           "opencode"
         ]
@@ -11968,7 +11984,7 @@
         ]
       },
       "lucide-react": {
-        "latest": "1.85.0",
+        "latest": "1.86.0",
         "usedBy": [
           "cline",
           "continue",
@@ -11979,7 +11995,7 @@
         ]
       },
       "lucide-solid": {
-        "latest": "1.85.0",
+        "latest": "1.86.0",
         "usedBy": [
           "kilo-code"
         ]
@@ -12011,7 +12027,7 @@
         ]
       },
       "mailparser": {
-        "latest": "3.15.1",
+        "latest": "3.15.2",
         "usedBy": [
           "qwen-code"
         ]
@@ -12152,7 +12168,7 @@
         ]
       },
       "mint": {
-        "latest": "4.3.120",
+        "latest": "4.3.125",
         "usedBy": [
           "acp"
         ]
@@ -12165,7 +12181,7 @@
         ]
       },
       "mobilewright": {
-        "latest": "0.0.73",
+        "latest": "1.0.0",
         "usedBy": [
           "qwen-code"
         ]
@@ -12287,7 +12303,7 @@
         ]
       },
       "next": {
-        "latest": "16.4.6",
+        "latest": "16.5.0",
         "usedBy": [
           "codex",
           "continue",
@@ -12391,7 +12407,7 @@
         ]
       },
       "nodemailer": {
-        "latest": "10.6.2",
+        "latest": "10.6.3",
         "usedBy": [
           "qwen-code"
         ]
@@ -12474,7 +12490,7 @@
         ]
       },
       "openai": {
-        "latest": "7.67.0",
+        "latest": "7.68.0",
         "usedBy": [
           "cline",
           "continue",
@@ -12587,7 +12603,7 @@
         ]
       },
       "pacote": {
-        "latest": "22.0.1",
+        "latest": "22.0.2",
         "usedBy": [
           "opencode"
         ]
@@ -12737,7 +12753,7 @@
         ]
       },
       "posthog-js": {
-        "latest": "1.456.5",
+        "latest": "1.456.7",
         "usedBy": [
           "cline",
           "kilo-code",
@@ -12745,7 +12761,7 @@
         ]
       },
       "posthog-node": {
-        "latest": "6.2.3",
+        "latest": "6.3.0",
         "usedBy": [
           "cline",
           "kilo-code"
@@ -12851,7 +12867,7 @@
         ]
       },
       "psychoscript": {
-        "latest": "0.6.0",
+        "latest": "0.9.0",
         "usedBy": [
           "opencode"
         ]
@@ -12872,7 +12888,7 @@
         ]
       },
       "puppeteer": {
-        "latest": "25.19.0",
+        "latest": "26.0.0",
         "usedBy": [
           "codex",
           "continue"
@@ -12886,7 +12902,7 @@
         ]
       },
       "puppeteer-core": {
-        "latest": "25.19.0",
+        "latest": "26.0.0",
         "usedBy": [
           "cline",
           "gemini-cli"
@@ -12970,13 +12986,13 @@
         ]
       },
       "react-aria": {
-        "latest": "3.53.1",
+        "latest": "3.54.0",
         "usedBy": [
           "openhands"
         ]
       },
       "react-aria-components": {
-        "latest": "1.22.1",
+        "latest": "1.23.0",
         "usedBy": [
           "openhands"
         ]
@@ -13381,13 +13397,13 @@
         ]
       },
       "rolldown": {
-        "latest": "1.3.4",
+        "latest": "1.4.0",
         "usedBy": [
           "claude-code"
         ]
       },
       "rollup": {
-        "latest": "4.69.2",
+        "latest": "4.69.3",
         "usedBy": [
           "claude-code",
           "continue"
@@ -13459,13 +13475,13 @@
         ]
       },
       "seroval": {
-        "latest": "1.8.3",
+        "latest": "1.8.5",
         "usedBy": [
           "kilo-code"
         ]
       },
       "seroval-plugins": {
-        "latest": "1.8.0",
+        "latest": "1.8.1",
         "usedBy": [
           "kilo-code"
         ]
@@ -13562,7 +13578,7 @@
         ]
       },
       "skills": {
-        "latest": "1.9.1",
+        "latest": "1.10.0",
         "usedBy": [
           "cline"
         ]
@@ -13656,7 +13672,7 @@
         ]
       },
       "standardwebhooks": {
-        "latest": "1.3.0",
+        "latest": "1.4.1",
         "usedBy": [
           "claude-code"
         ]
@@ -13668,14 +13684,14 @@
         ]
       },
       "storybook": {
-        "latest": "11.0.0",
+        "latest": "11.0.1",
         "usedBy": [
           "cline",
           "kilo-code"
         ]
       },
       "storybook-solidjs-vite": {
-        "latest": "10.7.4",
+        "latest": "11.0.1",
         "usedBy": [
           "kilo-code"
         ]
@@ -13817,7 +13833,7 @@
         ]
       },
       "tar": {
-        "latest": "8.0.4",
+        "latest": "8.1.0",
         "usedBy": [
           "cline",
           "continue",
@@ -14233,7 +14249,7 @@
         ]
       },
       "vercel": {
-        "latest": "68.2.0",
+        "latest": "68.3.0",
         "usedBy": [
           "codex"
         ]
@@ -14257,7 +14273,7 @@
         ]
       },
       "vite": {
-        "latest": "8.4.0",
+        "latest": "8.4.1",
         "usedBy": [
           "claude-code",
           "cline",
@@ -14698,7 +14714,7 @@
         ]
       },
       "authlib": {
-        "latest": "1.9.10",
+        "latest": "1.9.11",
         "usedBy": [
           "mistral-vibe"
         ]
@@ -14724,7 +14740,7 @@
         ]
       },
       "blaxel": {
-        "latest": "0.4.28",
+        "latest": "0.4.29",
         "usedBy": [
           "openai-agents"
         ]
@@ -14742,7 +14758,7 @@
         ]
       },
       "boto3": {
-        "latest": "1.44.17",
+        "latest": "1.44.18",
         "usedBy": [
           "claude-code",
           "openai-agents"
@@ -14755,7 +14771,7 @@
         ]
       },
       "botocore": {
-        "latest": "1.44.17",
+        "latest": "1.44.18",
         "usedBy": [
           "claude-code"
         ]
@@ -14885,7 +14901,7 @@
         ]
       },
       "cryptography": {
-        "latest": "50.0.2",
+        "latest": "51.0.0",
         "usedBy": [
           "aider",
           "claude-code",
@@ -14912,7 +14928,7 @@
         ]
       },
       "datamodel-code-generator": {
-        "latest": "0.106.0",
+        "latest": "0.107.0",
         "usedBy": [
           "codex",
           "mcp"
@@ -14926,7 +14942,7 @@
         ]
       },
       "daytona": {
-        "latest": "2.5.0",
+        "latest": "2.6.0",
         "usedBy": [
           "openai-agents"
         ]
@@ -14975,7 +14991,7 @@
         ]
       },
       "django": {
-        "latest": "6.1.3",
+        "latest": "6.1.4",
         "usedBy": [
           "continue"
         ]
@@ -15132,7 +15148,7 @@
         ]
       },
       "giturlparse": {
-        "latest": "0.16.0",
+        "latest": "0.17.0",
         "usedBy": [
           "mistral-vibe"
         ]
@@ -15144,13 +15160,13 @@
         ]
       },
       "google-api-core": {
-        "latest": "2.44.0",
+        "latest": "2.45.0",
         "usedBy": [
           "aider"
         ]
       },
       "google-auth": {
-        "latest": "2.63.1",
+        "latest": "2.63.2",
         "usedBy": [
           "aider",
           "claude-code",
@@ -15194,7 +15210,7 @@
         ]
       },
       "google-genai": {
-        "latest": "3.6.1",
+        "latest": "3.7.0",
         "usedBy": [
           "gemini-cli"
         ]
@@ -15577,7 +15593,7 @@
         ]
       },
       "litellm": {
-        "latest": "1.112.0",
+        "latest": "1.112.1",
         "usedBy": [
           "aider",
           "openai-agents",
@@ -15724,7 +15740,7 @@
         ]
       },
       "mixpanel": {
-        "latest": "5.5.0",
+        "latest": "5.6.0",
         "usedBy": [
           "aider"
         ]
@@ -15889,7 +15905,7 @@
         ]
       },
       "openai": {
-        "latest": "3.62.0",
+        "latest": "3.62.2",
         "usedBy": [
           "aider",
           "gptme",
@@ -16121,7 +16137,7 @@
         ]
       },
       "posthog": {
-        "latest": "8.7.2",
+        "latest": "8.10.1",
         "usedBy": [
           "aider"
         ]
@@ -16194,7 +16210,7 @@
         ]
       },
       "publicsuffixlist": {
-        "latest": "1.1.2.20261201",
+        "latest": "1.1.2.20261203",
         "usedBy": [
           "gptme"
         ]
@@ -16602,7 +16618,7 @@
         ]
       },
       "regex": {
-        "latest": "2026.11.30",
+        "latest": "2026.12.2",
         "usedBy": [
           "aider"
         ]
@@ -16914,7 +16930,7 @@
         ]
       },
       "standardwebhooks": {
-        "latest": "1.3.0",
+        "latest": "1.4.1",
         "usedBy": [
           "claude-code"
         ]
@@ -17064,7 +17080,7 @@
         ]
       },
       "tornado": {
-        "latest": "6.6.1",
+        "latest": "6.6.2",
         "usedBy": [
           "aider"
         ]
@@ -17082,7 +17098,7 @@
         ]
       },
       "transformers": {
-        "latest": "5.25.0",
+        "latest": "5.25.1",
         "usedBy": [
           "aider"
         ]
@@ -17145,7 +17161,7 @@
         ]
       },
       "twilio": {
-        "latest": "9.13.0",
+        "latest": "9.13.1",
         "usedBy": [
           "openai-agents"
         ]
@@ -17184,7 +17200,7 @@
         ]
       },
       "types-pytz": {
-        "latest": "2026.6.0.20261122",
+        "latest": "2026.6.0.20261202",
         "usedBy": [
           "zed"
         ]
@@ -17358,7 +17374,7 @@
         ]
       },
       "zensical": {
-        "latest": "0.1.4",
+        "latest": "0.1.5",
         "usedBy": [
           "mcp"
         ]
@@ -17383,5 +17399,186 @@
       }
     }
   },
-  "errors": []
+  "errors": [
+    {
+      "package": "npm:@storybook/addon-onboarding",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/@storybook%2faddon-onboarding/latest",
+      "kept": "11.0.0"
+    },
+    {
+      "package": "npm:morphdom",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/morphdom/latest",
+      "kept": "2.7.8"
+    },
+    {
+      "package": "npm:@ampcode/cli",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/@ampcode%2fcli/latest",
+      "kept": "0.0.1796155247-ga8c9dc"
+    },
+    {
+      "package": "npm:@storybook/addon-links",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/@storybook%2faddon-links/latest",
+      "kept": "11.0.0"
+    },
+    {
+      "package": "npm:@storybook/addon-vitest",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/@storybook%2faddon-vitest/latest",
+      "kept": "11.0.0"
+    },
+    {
+      "package": "npm:@types/katex",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/@types%2fkatex/latest",
+      "kept": "0.16.8"
+    },
+    {
+      "package": "npm:@earendil-works/pi-ai",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/@earendil-works%2fpi-ai/latest",
+      "kept": "1.7.0"
+    },
+    {
+      "package": "npm:@openai/agents-core",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/@openai%2fagents-core/latest",
+      "kept": "0.23.1"
+    },
+    {
+      "package": "npm:@cursor/sdk",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/@cursor%2fsdk/latest",
+      "kept": "1.5.3"
+    },
+    {
+      "package": "npm:@letta-ai/letta-agent-sdk",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/@letta-ai%2fletta-agent-sdk/latest",
+      "kept": "0.8.90"
+    },
+    {
+      "package": "npm:@letta-ai/letta-client",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/@letta-ai%2fletta-client/latest",
+      "kept": "1.12.1"
+    },
+    {
+      "package": "npm:@letta-ai/trajectory",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/@letta-ai%2ftrajectory/latest",
+      "kept": "0.4.4"
+    },
+    {
+      "package": "npm:cron-parser",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/cron-parser/latest",
+      "kept": "5.10.7"
+    },
+    {
+      "package": "npm:@slack/bolt",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/@slack%2fbolt/latest",
+      "kept": "5.1.0"
+    },
+    {
+      "package": "npm:@modelcontextprotocol/server-everything",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/@modelcontextprotocol%2fserver-everything/latest",
+      "kept": "2.4.0"
+    },
+    {
+      "package": "npm:@scarf/scarf",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/@scarf%2fscarf/latest",
+      "kept": "1.4.0"
+    },
+    {
+      "package": "npm:ink-text-input",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/ink-text-input/latest",
+      "kept": "6.0.0"
+    },
+    {
+      "package": "npm:madge",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/madge/latest",
+      "kept": "8.0.0"
+    },
+    {
+      "package": "npm:agent-desktop",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/agent-desktop/latest",
+      "kept": "1.4.0"
+    },
+    {
+      "package": "npm:@coinbase/agentkit",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/@coinbase%2fagentkit/latest",
+      "kept": "0.10.4"
+    },
+    {
+      "package": "npm:@ai-sdk/mcp",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/@ai-sdk%2fmcp/latest",
+      "kept": "2.0.108"
+    },
+    {
+      "package": "npm:danger-plugin-pr-hygiene",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/danger-plugin-pr-hygiene/latest",
+      "kept": "0.7.1"
+    },
+    {
+      "package": "npm:@fontsource/ibm-plex-mono",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/@fontsource%2fibm-plex-mono/latest",
+      "kept": "5.3.0"
+    },
+    {
+      "package": "npm:@fontsource/inter",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/@fontsource%2finter/latest",
+      "kept": "5.3.0"
+    },
+    {
+      "package": "npm:@types/sanitize-html",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/@types%2fsanitize-html/latest",
+      "kept": "2.16.2"
+    },
+    {
+      "package": "npm:sanitize-html",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/sanitize-html/latest",
+      "kept": "2.18.2"
+    },
+    {
+      "package": "npm:@csstools/css-tokenizer",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/@csstools%2fcss-tokenizer/latest",
+      "kept": "4.0.3"
+    },
+    {
+      "package": "npm:parse-srcset",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/parse-srcset/latest",
+      "kept": "1.0.2"
+    },
+    {
+      "package": "npm:@google/model-viewer",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/@google%2fmodel-viewer/latest",
+      "kept": "4.4.0"
+    },
+    {
+      "package": "npm:@hookform/resolvers",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/@hookform%2fresolvers/latest",
+      "kept": "7.0.10"
+    },
+    {
+      "package": "npm:@legendapp/state",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/@legendapp%2fstate/latest",
+      "kept": "2.1.15"
+    },
+    {
+      "package": "npm:@icons-pack/react-simple-icons",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/@icons-pack%2freact-simple-icons/latest",
+      "kept": "13.16.0"
+    },
+    {
+      "package": "npm:@radix-ui/react-context-menu",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/@radix-ui%2freact-context-menu/latest",
+      "kept": "2.4.1"
+    },
+    {
+      "package": "npm:@radix-ui/react-toast",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/@radix-ui%2freact-toast/latest",
+      "kept": "1.3.1"
+    },
+    {
+      "package": "npm:@tauri-apps/api",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/@tauri-apps%2fapi/latest",
+      "kept": "2.13.0"
+    },
+    {
+      "package": "npm:@tauri-apps/plugin-log",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/@tauri-apps%2fplugin-log/latest",
+      "kept": "2.10.2"
+    }
+  ]
 }
