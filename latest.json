@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T20:55:05.928Z",
+  "generatedAt": "2026-12-16T15:59:05.410Z",
   "tools": {
     "claude-code": {
       "name": "Claude Code",
@@ -8,13 +8,13 @@
       "install": "npm install -g @anthropic-ai/claude-code",
       "packages": {
         "npm": {
-          "@anthropic-ai/claude-code": "2.1.346",
-          "@anthropic-ai/claude-agent-sdk": "0.3.346",
-          "@anthropic-ai/sdk": "1.20.0"
+          "@anthropic-ai/claude-code": "2.1.348",
+          "@anthropic-ai/claude-agent-sdk": "0.3.348",
+          "@anthropic-ai/sdk": "1.21.0"
         },
         "pypi": {
-          "claude-agent-sdk": "0.2.193",
-          "anthropic": "2.20.0"
+          "claude-agent-sdk": "0.2.195",
+          "anthropic": "2.21.0"
         }
       },
       "manifests": 35
@@ -25,15 +25,15 @@
       "install": "npm install -g @openai/codex",
       "packages": {
         "npm": {
-          "@openai/codex": "0.177.3",
-          "@openai/codex-sdk": "0.177.3",
-          "openai": "7.74.0"
+          "@openai/codex": "0.178.0",
+          "@openai/codex-sdk": "0.178.0",
+          "openai": "7.76.0"
         },
         "pypi": {
-          "openai": "3.68.0"
+          "openai": "3.71.0"
         }
       },
-      "manifests": 199
+      "manifests": 200
     },
     "gemini-cli": {
       "name": "Gemini CLI",
@@ -41,8 +41,8 @@
       "install": "npm install -g @google/gemini-cli",
       "packages": {
         "npm": {
-          "@google/gemini-cli": "0.73.0",
-          "@google/genai": "3.9.0"
+          "@google/gemini-cli": "0.74.0",
+          "@google/genai": "3.10.0"
         }
       },
       "manifests": 12
@@ -53,7 +53,7 @@
       "install": "npm install -g @github/copilot",
       "packages": {
         "npm": {
-          "@github/copilot": "1.0.125"
+          "@github/copilot": "1.0.128"
         }
       },
       "manifests": 0
@@ -67,7 +67,7 @@
           "opencode-ai": "1.19.6"
         }
       },
-      "manifests": 69
+      "manifests": 132
     },
     "qwen-code": {
       "name": "Qwen Code",
@@ -75,10 +75,10 @@
       "install": "npm install -g @qwen-code/qwen-code",
       "packages": {
         "npm": {
-          "@qwen-code/qwen-code": "0.29.10"
+          "@qwen-code/qwen-code": "0.30.3"
         }
       },
-      "manifests": 65
+      "manifests": 66
     },
     "crush": {
       "name": "Crush",
@@ -149,7 +149,7 @@
       "install": "curl https://cursor.com/install -fsS | bash",
       "packages": {},
       "manifests": 0,
-      "release": "3.34.14"
+      "release": "3.35.4"
     },
     "github-copilot": {
       "name": "GitHub Copilot Chat (VS Code)",
@@ -165,7 +165,7 @@
       "install": "npm install -g @kilocode/cli",
       "packages": {
         "npm": {
-          "@kilocode/cli": "7.8.40"
+          "@kilocode/cli": "7.9.0"
         }
       },
       "manifests": 37
@@ -176,7 +176,7 @@
       "install": "npm install -g @sourcegraph/amp",
       "packages": {
         "npm": {
-          "@sourcegraph/amp": "0.0.1797105643-g70ef0f"
+          "@sourcegraph/amp": "0.0.1797422445-g4c8a6f"
         }
       },
       "manifests": 0
@@ -198,7 +198,7 @@
       "install": "npm install -g droid",
       "packages": {
         "npm": {
-          "droid": "1.33.0"
+          "droid": "1.35.0"
         }
       },
       "manifests": 0
@@ -220,7 +220,7 @@
       "install": "npm install -g @tencent-ai/codebuddy-code",
       "packages": {
         "npm": {
-          "@tencent-ai/codebuddy-code": "2.191.0"
+          "@tencent-ai/codebuddy-code": "2.191.3"
         }
       },
       "manifests": 0
@@ -231,7 +231,7 @@
       "install": "npm install -g @letta-ai/letta-code",
       "packages": {
         "npm": {
-          "@letta-ai/letta-code": "0.34.98"
+          "@letta-ai/letta-code": "0.34.103"
         }
       },
       "manifests": 2
@@ -242,7 +242,7 @@
       "install": "uv tool install mistral-vibe",
       "packages": {
         "pypi": {
-          "mistral-vibe": "3.2.3"
+          "mistral-vibe": "3.2.4"
         }
       },
       "manifests": 3
@@ -267,7 +267,7 @@
           "@zed-industries/claude-code-acp": "0.16.2"
         }
       },
-      "manifests": 257,
+      "manifests": 258,
       "release": "v1.32.0"
     },
     "gptme": {
@@ -351,7 +351,7 @@
         ]
       },
       "agent-client-protocol-schema": {
-        "latest": "1.25.0",
+        "latest": "1.26.0",
         "usedBy": [
           "goose"
         ]
@@ -477,6 +477,7 @@
         "latest": "2.6.0",
         "usedBy": [
           "codex",
+          "opencode",
           "zed"
         ]
       },
@@ -545,7 +546,7 @@
         ]
       },
       "aws-config": {
-        "latest": "1.14.0",
+        "latest": "1.15.0",
         "usedBy": [
           "codex",
           "goose",
@@ -553,7 +554,7 @@
         ]
       },
       "aws-credential-types": {
-        "latest": "1.3.2",
+        "latest": "1.4.0",
         "usedBy": [
           "codex",
           "zed"
@@ -567,38 +568,38 @@
         ]
       },
       "aws-sdk-bedrock": {
-        "latest": "1.173.0",
+        "latest": "1.174.0",
         "usedBy": [
           "zed"
         ]
       },
       "aws-sdk-bedrockruntime": {
-        "latest": "1.160.0",
+        "latest": "1.161.0",
         "usedBy": [
           "goose",
           "zed"
         ]
       },
       "aws-sdk-kinesis": {
-        "latest": "1.136.0",
+        "latest": "1.137.0",
         "usedBy": [
           "zed"
         ]
       },
       "aws-sdk-s3": {
-        "latest": "1.165.0",
+        "latest": "1.166.0",
         "usedBy": [
           "zed"
         ]
       },
       "aws-sdk-sagemakerruntime": {
-        "latest": "1.129.0",
+        "latest": "1.130.0",
         "usedBy": [
           "goose"
         ]
       },
       "aws-sigv4": {
-        "latest": "1.7.0",
+        "latest": "1.7.1",
         "usedBy": [
           "codex",
           "zed"
@@ -687,7 +688,8 @@
         "latest": "0.6.2",
         "usedBy": [
           "codex",
-          "qwen-code"
+          "qwen-code",
+          "zed"
         ]
       },
       "bm25": {
@@ -706,6 +708,12 @@
         "latest": "0.5.0",
         "usedBy": [
           "zed"
+        ]
+      },
+      "bytemuck": {
+        "latest": "1.25.2",
+        "usedBy": [
+          "opencode"
         ]
       },
       "byteorder": {
@@ -789,6 +797,18 @@
         "usedBy": [
           "codex",
           "mistral-vibe"
+        ]
+      },
+      "cef": {
+        "latest": "158.1.1+158.0.7",
+        "usedBy": [
+          "opencode"
+        ]
+      },
+      "cef-dll-sys": {
+        "latest": "158.1.1+158.0.7",
+        "usedBy": [
+          "opencode"
         ]
       },
       "chardetng": {
@@ -961,6 +981,12 @@
           "zed"
         ]
       },
+      "crc32fast": {
+        "latest": "1.5.6",
+        "usedBy": [
+          "opencode"
+        ]
+      },
       "criterion": {
         "latest": "0.8.2",
         "usedBy": [
@@ -1002,7 +1028,7 @@
         ]
       },
       "ctor": {
-        "latest": "1.0.14",
+        "latest": "1.0.15",
         "usedBy": [
           "codex",
           "goose",
@@ -1116,7 +1142,7 @@
         ]
       },
       "dtor": {
-        "latest": "1.0.7",
+        "latest": "1.0.8",
         "usedBy": [
           "goose"
         ]
@@ -1130,14 +1156,14 @@
         ]
       },
       "dylint_linting": {
-        "latest": "6.6.0",
+        "latest": "6.7.0",
         "usedBy": [
           "codex",
           "zed"
         ]
       },
       "dylint_testing": {
-        "latest": "6.6.0",
+        "latest": "6.7.0",
         "usedBy": [
           "codex",
           "zed"
@@ -1314,6 +1340,7 @@
       "futures-lite": {
         "latest": "2.7.0",
         "usedBy": [
+          "opencode",
           "zed"
         ]
       },
@@ -1343,6 +1370,7 @@
           "goose",
           "gptme",
           "mistral-vibe",
+          "opencode",
           "zed"
         ]
       },
@@ -1486,6 +1514,7 @@
         "usedBy": [
           "codex",
           "goose",
+          "opencode",
           "zed"
         ]
       },
@@ -1508,7 +1537,7 @@
         ]
       },
       "httpdate": {
-        "latest": "1.0.3",
+        "latest": "1.0.4",
         "usedBy": [
           "codex"
         ]
@@ -1526,7 +1555,7 @@
         ]
       },
       "hyper-rustls": {
-        "latest": "0.27.10",
+        "latest": "0.27.11",
         "usedBy": [
           "codex"
         ]
@@ -1555,10 +1584,17 @@
           "codex"
         ]
       },
+      "icu_normalizer": {
+        "latest": "2.4.0",
+        "usedBy": [
+          "opencode"
+        ]
+      },
       "icu_properties": {
         "latest": "2.4.0",
         "usedBy": [
-          "codex"
+          "codex",
+          "opencode"
         ]
       },
       "icu_provider": {
@@ -1595,6 +1631,7 @@
           "codex",
           "goose",
           "mistral-vibe",
+          "opencode",
           "qwen-code",
           "zed"
         ]
@@ -1630,7 +1667,7 @@
         ]
       },
       "indoc": {
-        "latest": "2.0.8",
+        "latest": "2.0.9",
         "usedBy": [
           "goose",
           "zed"
@@ -1645,7 +1682,7 @@
         ]
       },
       "inventory": {
-        "latest": "0.3.25",
+        "latest": "0.3.26",
         "usedBy": [
           "codex",
           "zed"
@@ -1676,16 +1713,23 @@
         ]
       },
       "itertools": {
-        "latest": "0.15.0",
+        "latest": "0.16.0",
         "usedBy": [
           "codex",
           "zed"
+        ]
+      },
+      "jpeg-encoder": {
+        "latest": "0.7.1",
+        "usedBy": [
+          "opencode"
         ]
       },
       "js-sys": {
         "latest": "0.3.107",
         "usedBy": [
           "goose",
+          "opencode",
           "zed"
         ]
       },
@@ -1696,7 +1740,7 @@
         ]
       },
       "jsonschema": {
-        "latest": "0.66.0",
+        "latest": "0.66.1",
         "usedBy": [
           "goose",
           "mistral-vibe",
@@ -1741,12 +1785,6 @@
         "latest": "1.1.0",
         "usedBy": [
           "mistral-vibe"
-        ]
-      },
-      "landlock": {
-        "latest": "0.4.8",
-        "usedBy": [
-          "codex"
         ]
       },
       "lazy_static": {
@@ -1879,11 +1917,12 @@
       "memmap2": {
         "latest": "0.9.12",
         "usedBy": [
+          "opencode",
           "qwen-code"
         ]
       },
       "merman": {
-        "latest": "0.12.4",
+        "latest": "0.12.5",
         "usedBy": [
           "zed"
         ]
@@ -1897,6 +1936,7 @@
       "mimalloc": {
         "latest": "0.1.52",
         "usedBy": [
+          "opencode",
           "zed"
         ]
       },
@@ -2052,17 +2092,34 @@
         "latest": "0.6.5",
         "usedBy": [
           "codex",
-          "qwen-code"
+          "opencode",
+          "qwen-code",
+          "zed"
         ]
       },
       "objc2-app-kit": {
         "latest": "0.3.2",
         "usedBy": [
           "codex",
-          "qwen-code"
+          "opencode",
+          "qwen-code",
+          "zed"
         ]
       },
       "objc2-core-foundation": {
+        "latest": "0.3.2",
+        "usedBy": [
+          "opencode",
+          "zed"
+        ]
+      },
+      "objc2-core-graphics": {
+        "latest": "0.3.2",
+        "usedBy": [
+          "zed"
+        ]
+      },
+      "objc2-core-media": {
         "latest": "0.3.2",
         "usedBy": [
           "zed"
@@ -2078,8 +2135,15 @@
         "latest": "0.3.2",
         "usedBy": [
           "codex",
+          "opencode",
           "qwen-code",
           "zed"
+        ]
+      },
+      "objc2-io-surface": {
+        "latest": "0.3.2",
+        "usedBy": [
+          "opencode"
         ]
       },
       "objc2-local-authentication": {
@@ -2088,10 +2152,22 @@
           "codex"
         ]
       },
+      "objc2-metal": {
+        "latest": "0.3.2",
+        "usedBy": [
+          "opencode"
+        ]
+      },
       "objc2-quartz-core": {
         "latest": "0.3.2",
         "usedBy": [
           "qwen-code"
+        ]
+      },
+      "objc2-screen-capture-kit": {
+        "latest": "0.3.2",
+        "usedBy": [
+          "zed"
         ]
       },
       "octocrab": {
@@ -2173,7 +2249,7 @@
         ]
       },
       "opentui": {
-        "latest": "0.9.17",
+        "latest": "0.9.18",
         "usedBy": [
           "opencode"
         ]
@@ -2203,37 +2279,37 @@
         ]
       },
       "oxc_allocator": {
-        "latest": "0.162.0",
+        "latest": "0.163.0",
         "usedBy": [
           "opencode"
         ]
       },
       "oxc_ast": {
-        "latest": "0.162.0",
+        "latest": "0.163.0",
         "usedBy": [
           "opencode"
         ]
       },
       "oxc_ast_visit": {
-        "latest": "0.162.0",
+        "latest": "0.163.0",
         "usedBy": [
           "opencode"
         ]
       },
       "oxc_parser": {
-        "latest": "0.162.0",
+        "latest": "0.163.0",
         "usedBy": [
           "opencode"
         ]
       },
       "oxc_regular_expression": {
-        "latest": "0.162.0",
+        "latest": "0.163.0",
         "usedBy": [
           "opencode"
         ]
       },
       "oxc_span": {
-        "latest": "0.162.0",
+        "latest": "0.163.0",
         "usedBy": [
           "opencode"
         ]
@@ -2300,7 +2376,7 @@
         ]
       },
       "pem": {
-        "latest": "4.0.0",
+        "latest": "4.0.1",
         "usedBy": [
           "goose"
         ]
@@ -2341,12 +2417,20 @@
       "png": {
         "latest": "0.18.1",
         "usedBy": [
-          "codex"
+          "codex",
+          "opencode"
+        ]
+      },
+      "polling": {
+        "latest": "3.12.0",
+        "usedBy": [
+          "opencode"
         ]
       },
       "pollster": {
         "latest": "1.0.3",
         "usedBy": [
+          "opencode",
           "zed"
         ]
       },
@@ -2458,7 +2542,7 @@
         ]
       },
       "psl": {
-        "latest": "2.1.277",
+        "latest": "2.1.280",
         "usedBy": [
           "goose"
         ]
@@ -2469,6 +2553,7 @@
           "codex",
           "goose",
           "mistral-vibe",
+          "opencode",
           "qwen-code",
           "zed"
         ]
@@ -2483,7 +2568,8 @@
         "latest": "0.15.0",
         "usedBy": [
           "goose",
-          "gptme"
+          "gptme",
+          "opencode"
         ]
       },
       "quick-xml": {
@@ -2508,55 +2594,55 @@
         ]
       },
       "rama-core": {
-        "latest": "0.4.0",
+        "latest": "0.5.0",
         "usedBy": [
           "codex"
         ]
       },
       "rama-dns": {
-        "latest": "0.4.0",
+        "latest": "0.5.0",
         "usedBy": [
           "codex"
         ]
       },
       "rama-http": {
-        "latest": "0.4.0",
+        "latest": "0.5.0",
         "usedBy": [
           "codex"
         ]
       },
       "rama-http-backend": {
-        "latest": "0.4.0",
+        "latest": "0.5.0",
         "usedBy": [
           "codex"
         ]
       },
       "rama-net": {
-        "latest": "0.4.0",
+        "latest": "0.5.0",
         "usedBy": [
           "codex"
         ]
       },
       "rama-socks5": {
-        "latest": "0.4.0",
+        "latest": "0.5.0",
         "usedBy": [
           "codex"
         ]
       },
       "rama-tcp": {
-        "latest": "0.4.0",
+        "latest": "0.5.0",
         "usedBy": [
           "codex"
         ]
       },
       "rama-tls-rustls": {
-        "latest": "0.4.0",
+        "latest": "0.5.0",
         "usedBy": [
           "codex"
         ]
       },
       "rama-unix": {
-        "latest": "0.4.0",
+        "latest": "0.5.0",
         "usedBy": [
           "codex"
         ]
@@ -2674,7 +2760,7 @@
         ]
       },
       "rmcp": {
-        "latest": "3.13.0",
+        "latest": "3.15.0",
         "usedBy": [
           "codex",
           "goose",
@@ -2685,6 +2771,12 @@
         "latest": "7.5.5",
         "usedBy": [
           "zed"
+        ]
+      },
+      "rqrr": {
+        "latest": "0.11.0",
+        "usedBy": [
+          "opencode"
         ]
       },
       "rsa": {
@@ -2700,7 +2792,7 @@
         ]
       },
       "rtc": {
-        "latest": "0.21.3",
+        "latest": "0.21.4",
         "usedBy": [
           "codex"
         ]
@@ -2715,7 +2807,8 @@
       "rusqlite": {
         "latest": "0.44.0",
         "usedBy": [
-          "continue"
+          "continue",
+          "opencode"
         ]
       },
       "rust-embed": {
@@ -2725,8 +2818,9 @@
         ]
       },
       "rustc-hash": {
-        "latest": "2.1.4",
+        "latest": "2.1.5",
         "usedBy": [
+          "opencode",
           "zed"
         ]
       },
@@ -2750,7 +2844,8 @@
       "rustls-native-certs": {
         "latest": "0.8.5",
         "usedBy": [
-          "codex"
+          "codex",
+          "opencode"
         ]
       },
       "rustls-pki-types": {
@@ -2768,6 +2863,18 @@
           "zed"
         ]
       },
+      "rusty-leveldb": {
+        "latest": "4.0.2",
+        "usedBy": [
+          "opencode"
+        ]
+      },
+      "rustybuzz": {
+        "latest": "0.20.1",
+        "usedBy": [
+          "opencode"
+        ]
+      },
       "rustyline": {
         "latest": "19.0.0",
         "usedBy": [
@@ -2775,7 +2882,7 @@
         ]
       },
       "safemlx": {
-        "latest": "0.5.0",
+        "latest": "0.6.0",
         "usedBy": [
           "goose"
         ]
@@ -2813,8 +2920,7 @@
       "scopeguard": {
         "latest": "1.2.0",
         "usedBy": [
-          "codex",
-          "zed"
+          "codex"
         ]
       },
       "screencapturekit": {
@@ -2857,7 +2963,8 @@
       "security-framework": {
         "latest": "3.7.0",
         "usedBy": [
-          "codex"
+          "codex",
+          "opencode"
         ]
       },
       "security-framework-sys": {
@@ -3078,13 +3185,15 @@
       "snap": {
         "latest": "1.1.2",
         "usedBy": [
-          "goose"
+          "goose",
+          "opencode"
         ]
       },
       "socket2": {
         "latest": "0.6.7",
         "usedBy": [
-          "codex"
+          "codex",
+          "opencode"
         ]
       },
       "socks5-protocol": {
@@ -3249,7 +3358,7 @@
         ]
       },
       "tar": {
-        "latest": "0.4.46",
+        "latest": "0.4.47",
         "usedBy": [
           "codex",
           "goose",
@@ -3258,14 +3367,14 @@
         ]
       },
       "tauri": {
-        "latest": "2.13.0",
+        "latest": "2.13.1",
         "usedBy": [
           "gptme",
           "qwen-code"
         ]
       },
       "tauri-build": {
-        "latest": "2.8.0",
+        "latest": "2.8.1",
         "usedBy": [
           "gptme",
           "qwen-code"
@@ -3411,7 +3520,7 @@
         ]
       },
       "tokenizers": {
-        "latest": "0.23.2",
+        "latest": "1.0.0",
         "usedBy": [
           "goose"
         ]
@@ -3491,23 +3600,24 @@
         "usedBy": [
           "codex",
           "mistral-vibe",
+          "opencode",
           "zed"
         ]
       },
       "tonic": {
-        "latest": "0.14.10",
+        "latest": "0.14.11",
         "usedBy": [
           "codex"
         ]
       },
       "tonic-prost": {
-        "latest": "0.14.10",
+        "latest": "0.14.11",
         "usedBy": [
           "codex"
         ]
       },
       "tonic-prost-build": {
-        "latest": "0.14.10",
+        "latest": "0.14.11",
         "usedBy": [
           "codex"
         ]
@@ -3540,7 +3650,7 @@
         ]
       },
       "tracing": {
-        "latest": "0.1.44",
+        "latest": "0.1.45",
         "usedBy": [
           "codex",
           "goose",
@@ -3550,7 +3660,7 @@
         ]
       },
       "tracing-appender": {
-        "latest": "0.2.5",
+        "latest": "0.2.6",
         "usedBy": [
           "codex",
           "goose"
@@ -3570,7 +3680,7 @@
         ]
       },
       "tracing-subscriber": {
-        "latest": "0.3.23",
+        "latest": "0.3.24",
         "usedBy": [
           "codex",
           "goose",
@@ -3598,7 +3708,7 @@
         ]
       },
       "tree-sitter": {
-        "latest": "0.27.2",
+        "latest": "0.27.3",
         "usedBy": [
           "codex",
           "goose"
@@ -3808,7 +3918,7 @@
         ]
       },
       "tree-sitter-scala": {
-        "latest": "0.26.14",
+        "latest": "0.26.15",
         "usedBy": [
           "opencode"
         ]
@@ -3872,7 +3982,8 @@
       "tungstenite": {
         "latest": "0.30.0",
         "usedBy": [
-          "codex"
+          "codex",
+          "opencode"
         ]
       },
       "two-face": {
@@ -3882,10 +3993,17 @@
           "mistral-vibe"
         ]
       },
+      "twox-hash": {
+        "latest": "2.1.5",
+        "usedBy": [
+          "opencode"
+        ]
+      },
       "uds_windows": {
         "latest": "1.2.1",
         "usedBy": [
-          "codex"
+          "codex",
+          "opencode"
         ]
       },
       "umya-spreadsheet": {
@@ -3960,7 +4078,7 @@
         ]
       },
       "unindent": {
-        "latest": "0.2.4",
+        "latest": "0.2.5",
         "usedBy": [
           "zed"
         ]
@@ -3968,6 +4086,7 @@
       "ureq": {
         "latest": "3.6.0",
         "usedBy": [
+          "opencode",
           "qwen-code"
         ]
       },
@@ -4020,6 +4139,12 @@
           "codex"
         ]
       },
+      "vello": {
+        "latest": "0.12.1",
+        "usedBy": [
+          "opencode"
+        ]
+      },
       "vscode_theme": {
         "latest": "0.2.0",
         "usedBy": [
@@ -4054,13 +4179,15 @@
       "wasm-bindgen": {
         "latest": "0.2.130",
         "usedBy": [
+          "opencode",
           "zed"
         ]
       },
       "wasm-bindgen-futures": {
         "latest": "0.4.80",
         "usedBy": [
-          "goose"
+          "goose",
+          "opencode"
         ]
       },
       "wasm-bindgen-test": {
@@ -4102,12 +4229,14 @@
       "web-sys": {
         "latest": "0.3.107",
         "usedBy": [
+          "opencode",
           "zed"
         ]
       },
       "web-time": {
         "latest": "1.1.0",
         "usedBy": [
+          "opencode",
           "zed"
         ]
       },
@@ -4127,11 +4256,12 @@
       "webpki-roots": {
         "latest": "1.0.12",
         "usedBy": [
+          "opencode",
           "zed"
         ]
       },
       "webrtc": {
-        "latest": "0.21.3",
+        "latest": "0.21.4",
         "usedBy": [
           "codex"
         ]
@@ -4179,6 +4309,7 @@
         "latest": "0.101.0",
         "usedBy": [
           "codex",
+          "opencode",
           "qwen-code",
           "zed"
         ]
@@ -4192,6 +4323,7 @@
       "windows-registry": {
         "latest": "0.101.0",
         "usedBy": [
+          "opencode",
           "zed"
         ]
       },
@@ -4262,6 +4394,7 @@
         "latest": "6.6.0",
         "usedBy": [
           "codex",
+          "opencode",
           "qwen-code"
         ]
       },
@@ -4291,14 +4424,22 @@
         "usedBy": [
           "codex",
           "goose",
+          "opencode",
           "qwen-code",
           "zed"
         ]
       },
       "zune-core": {
-        "latest": "0.5.4",
+        "latest": "0.5.5",
         "usedBy": [
+          "opencode",
           "qwen-code"
+        ]
+      },
+      "zune-jpeg": {
+        "latest": "0.5.17",
+        "usedBy": [
+          "opencode"
         ]
       }
     },
@@ -4310,19 +4451,19 @@
         ]
       },
       "charm.land/bubbletea/v2": {
-        "latest": "v2.3.0",
+        "latest": "v2.4.1",
         "usedBy": [
           "crush"
         ]
       },
       "charm.land/catwalk/v3": {
-        "latest": "v3.7.10",
+        "latest": "v3.11.3",
         "usedBy": [
           "crush"
         ]
       },
       "charm.land/cvt": {
-        "latest": "v1.0.0",
+        "latest": "v1.0.1",
         "usedBy": [
           "crush"
         ]
@@ -4364,19 +4505,19 @@
         ]
       },
       "charm.land/turtle/coreutils": {
-        "latest": "v0.3.1",
+        "latest": "v0.3.2",
         "usedBy": [
           "crush"
         ]
       },
       "charm.land/turtle/fsx": {
-        "latest": "v0.1.0",
+        "latest": "v0.2.0",
         "usedBy": [
           "crush"
         ]
       },
       "charm.land/turtle/shcoreutils": {
-        "latest": "v0.2.3",
+        "latest": "v0.2.4",
         "usedBy": [
           "crush"
         ]
@@ -4400,7 +4541,7 @@
         ]
       },
       "cloud.google.com/go/auth": {
-        "latest": "v0.24.6",
+        "latest": "v0.24.8",
         "usedBy": [
           "crush"
         ]
@@ -4454,91 +4595,91 @@
         ]
       },
       "github.com/aws/aws-sdk-go-v2": {
-        "latest": "v1.49.1",
+        "latest": "v1.51.0",
         "usedBy": [
           "crush"
         ]
       },
       "github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream": {
-        "latest": "v1.7.30",
+        "latest": "v1.8.0",
         "usedBy": [
           "crush"
         ]
       },
       "github.com/aws/aws-sdk-go-v2/config": {
-        "latest": "v1.33.30",
+        "latest": "v1.34.1",
         "usedBy": [
           "crush"
         ]
       },
       "github.com/aws/aws-sdk-go-v2/credentials": {
-        "latest": "v1.21.11",
+        "latest": "v1.22.1",
         "usedBy": [
           "crush"
         ]
       },
       "github.com/aws/aws-sdk-go-v2/feature/ec2/imds": {
-        "latest": "v1.20.13",
+        "latest": "v1.20.15",
         "usedBy": [
           "crush"
         ]
       },
       "github.com/aws/aws-sdk-go-v2/internal/configsources": {
-        "latest": "v1.5.16",
+        "latest": "v1.5.18",
         "usedBy": [
           "crush"
         ]
       },
       "github.com/aws/aws-sdk-go-v2/internal/endpoints/v2": {
-        "latest": "v2.8.16",
+        "latest": "v2.8.18",
         "usedBy": [
           "crush"
         ]
       },
       "github.com/aws/aws-sdk-go-v2/internal/v4a": {
-        "latest": "v1.5.16",
+        "latest": "v1.5.18",
         "usedBy": [
           "crush"
         ]
       },
       "github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding": {
-        "latest": "v1.13.28",
+        "latest": "v1.13.30",
         "usedBy": [
           "crush"
         ]
       },
       "github.com/aws/aws-sdk-go-v2/service/internal/presigned-url": {
-        "latest": "v1.14.16",
+        "latest": "v1.14.18",
         "usedBy": [
           "crush"
         ]
       },
       "github.com/aws/aws-sdk-go-v2/service/signin": {
-        "latest": "v1.15.0",
+        "latest": "v1.16.1",
         "usedBy": [
           "crush"
         ]
       },
       "github.com/aws/aws-sdk-go-v2/service/sso": {
-        "latest": "v1.40.0",
+        "latest": "v1.41.1",
         "usedBy": [
           "crush"
         ]
       },
       "github.com/aws/aws-sdk-go-v2/service/ssooidc": {
-        "latest": "v1.45.0",
+        "latest": "v1.46.1",
         "usedBy": [
           "crush"
         ]
       },
       "github.com/aws/aws-sdk-go-v2/service/sts": {
-        "latest": "v1.56.1",
+        "latest": "v1.57.1",
         "usedBy": [
           "crush"
         ]
       },
       "github.com/aws/smithy-go": {
-        "latest": "v1.30.0",
+        "latest": "v1.31.0",
         "usedBy": [
           "crush"
         ]
@@ -4561,6 +4702,12 @@
           "crush"
         ]
       },
+      "github.com/bits-and-blooms/bitset": {
+        "latest": "v1.30.0",
+        "usedBy": [
+          "crush"
+        ]
+      },
       "github.com/bmatcuk/doublestar/v4": {
         "latest": "v4.10.7",
         "usedBy": [
@@ -4568,7 +4715,7 @@
         ]
       },
       "github.com/buger/jsonparser": {
-        "latest": "v1.6.1",
+        "latest": "v1.7.0",
         "usedBy": [
           "crush"
         ]
@@ -4592,13 +4739,13 @@
         ]
       },
       "github.com/charmbracelet/ultraviolet": {
-        "latest": "v0.0.0-20261204153200-39a299002c94",
+        "latest": "v0.0.0-20261216112014-4a8c41abade1",
         "usedBy": [
           "crush"
         ]
       },
       "github.com/charmbracelet/x/ansi": {
-        "latest": "v0.12.0",
+        "latest": "v0.12.1",
         "usedBy": [
           "crush"
         ]
@@ -4778,7 +4925,7 @@
         ]
       },
       "github.com/go-git/go-git/v5": {
-        "latest": "v5.19.4",
+        "latest": "v5.19.5",
         "usedBy": [
           "crush"
         ]
@@ -4904,7 +5051,7 @@
         ]
       },
       "github.com/itchyny/gojq": {
-        "latest": "v0.12.20",
+        "latest": "v0.12.21",
         "usedBy": [
           "crush"
         ]
@@ -4952,7 +5099,7 @@
         ]
       },
       "github.com/klauspost/compress": {
-        "latest": "v1.20.5",
+        "latest": "v1.21.0",
         "usedBy": [
           "crush"
         ]
@@ -5252,7 +5399,7 @@
         ]
       },
       "github.com/yuin/goldmark": {
-        "latest": "v1.8.7",
+        "latest": "v1.8.8",
         "usedBy": [
           "crush"
         ]
@@ -5264,7 +5411,7 @@
         ]
       },
       "github.com/zeebo/xxh3": {
-        "latest": "v1.2.0",
+        "latest": "v1.2.1",
         "usedBy": [
           "crush"
         ]
@@ -5348,19 +5495,19 @@
         ]
       },
       "golang.org/x/crypto": {
-        "latest": "v0.61.0",
+        "latest": "v0.62.0",
         "usedBy": [
           "crush"
         ]
       },
       "golang.org/x/exp": {
-        "latest": "v0.0.0-20261211212107-2c960c75c82f",
+        "latest": "v0.0.0-20261216152054-b7a3c825e62f",
         "usedBy": [
           "crush"
         ]
       },
       "golang.org/x/exp/shiny": {
-        "latest": "v0.0.0-20261211212107-2c960c75c82f",
+        "latest": "v0.0.0-20261216152054-b7a3c825e62f",
         "usedBy": [
           "crush"
         ]
@@ -5420,19 +5567,19 @@
         ]
       },
       "google.golang.org/api": {
-        "latest": "v0.318.0",
+        "latest": "v0.319.0",
         "usedBy": [
           "crush"
         ]
       },
       "google.golang.org/genai": {
-        "latest": "v1.82.0",
+        "latest": "v1.83.0",
         "usedBy": [
           "crush"
         ]
       },
       "google.golang.org/genproto/googleapis/rpc": {
-        "latest": "v0.0.0-20261208174415-ec42e8b014cb",
+        "latest": "v0.0.0-20261214173527-5f09e1c32006",
         "usedBy": [
           "crush"
         ]
@@ -5515,6 +5662,7 @@
         "latest": "1.3.0",
         "usedBy": [
           "gemini-cli",
+          "openai-agents",
           "qwen-code"
         ]
       },
@@ -5549,20 +5697,20 @@
         ]
       },
       "@ai-sdk/alibaba": {
-        "latest": "2.0.104",
+        "latest": "2.0.106",
         "usedBy": [
           "kilo-code"
         ]
       },
       "@ai-sdk/amazon-bedrock": {
-        "latest": "5.0.161",
+        "latest": "5.0.163",
         "usedBy": [
           "cline",
           "kilo-code"
         ]
       },
       "@ai-sdk/anthropic": {
-        "latest": "4.0.120",
+        "latest": "4.0.121",
         "usedBy": [
           "cline",
           "continue",
@@ -5571,44 +5719,44 @@
         ]
       },
       "@ai-sdk/azure": {
-        "latest": "4.0.142",
+        "latest": "4.0.145",
         "usedBy": [
           "kilo-code"
         ]
       },
       "@ai-sdk/cerebras": {
-        "latest": "3.0.106",
+        "latest": "3.0.108",
         "usedBy": [
           "kilo-code"
         ]
       },
       "@ai-sdk/cohere": {
-        "latest": "4.0.97",
+        "latest": "4.0.99",
         "usedBy": [
           "kilo-code"
         ]
       },
       "@ai-sdk/deepinfra": {
-        "latest": "3.0.107",
+        "latest": "3.0.109",
         "usedBy": [
           "kilo-code"
         ]
       },
       "@ai-sdk/deepseek": {
-        "latest": "3.0.98",
+        "latest": "3.0.100",
         "usedBy": [
           "continue"
         ]
       },
       "@ai-sdk/gateway": {
-        "latest": "4.0.167",
+        "latest": "4.0.169",
         "usedBy": [
           "cline",
           "kilo-code"
         ]
       },
       "@ai-sdk/google": {
-        "latest": "4.0.139",
+        "latest": "4.0.142",
         "usedBy": [
           "cline",
           "continue",
@@ -5616,33 +5764,33 @@
         ]
       },
       "@ai-sdk/google-vertex": {
-        "latest": "5.0.161",
+        "latest": "5.0.163",
         "usedBy": [
           "cline",
           "kilo-code"
         ]
       },
       "@ai-sdk/groq": {
-        "latest": "4.0.95",
+        "latest": "4.0.97",
         "usedBy": [
           "kilo-code"
         ]
       },
       "@ai-sdk/mcp": {
-        "latest": "2.0.115",
+        "latest": "2.0.116",
         "usedBy": [
           "grok-cli"
         ]
       },
       "@ai-sdk/mistral": {
-        "latest": "4.0.99",
+        "latest": "4.0.101",
         "usedBy": [
           "cline",
           "kilo-code"
         ]
       },
       "@ai-sdk/openai": {
-        "latest": "4.0.134",
+        "latest": "4.0.136",
         "usedBy": [
           "cline",
           "continue",
@@ -5650,7 +5798,7 @@
         ]
       },
       "@ai-sdk/openai-compatible": {
-        "latest": "3.0.105",
+        "latest": "3.0.106",
         "usedBy": [
           "cline",
           "kilo-code",
@@ -5658,13 +5806,13 @@
         ]
       },
       "@ai-sdk/perplexity": {
-        "latest": "5.0.47",
+        "latest": "5.0.48",
         "usedBy": [
           "kilo-code"
         ]
       },
       "@ai-sdk/provider": {
-        "latest": "4.0.40",
+        "latest": "4.0.41",
         "usedBy": [
           "cline",
           "kilo-code",
@@ -5673,7 +5821,7 @@
         ]
       },
       "@ai-sdk/provider-utils": {
-        "latest": "5.0.92",
+        "latest": "5.0.94",
         "usedBy": [
           "cline",
           "grok-cli",
@@ -5681,13 +5829,13 @@
         ]
       },
       "@ai-sdk/react": {
-        "latest": "4.0.201",
+        "latest": "4.0.203",
         "usedBy": [
           "codex"
         ]
       },
       "@ai-sdk/togetherai": {
-        "latest": "3.0.108",
+        "latest": "3.0.109",
         "usedBy": [
           "kilo-code"
         ]
@@ -5699,7 +5847,7 @@
         ]
       },
       "@ai-sdk/xai": {
-        "latest": "5.0.62",
+        "latest": "5.0.65",
         "usedBy": [
           "continue",
           "grok-cli",
@@ -5713,7 +5861,7 @@
         ]
       },
       "@ampcode/cli": {
-        "latest": "0.0.1797105643-g70ef0f",
+        "latest": "0.0.1797422445-g4c8a6f",
         "usedBy": [
           "amp"
         ]
@@ -5731,7 +5879,7 @@
         ]
       },
       "@anthropic-ai/claude-agent-sdk": {
-        "latest": "0.3.346",
+        "latest": "0.3.348",
         "usedBy": [
           "github-copilot",
           "opencode"
@@ -5744,7 +5892,7 @@
         ]
       },
       "@anthropic-ai/sdk": {
-        "latest": "1.20.0",
+        "latest": "1.21.0",
         "usedBy": [
           "claude-code",
           "cline",
@@ -5754,32 +5902,27 @@
           "qwen-code"
         ]
       },
-      "@arethetypeswrong/cli": {
-        "latest": "0.18.6",
-        "usedBy": [
-          "codex"
-        ]
-      },
       "@arethetypeswrong/core": {
         "latest": "0.18.5",
         "usedBy": [
-          "claude-code"
+          "claude-code",
+          "codex"
         ]
       },
       "@ast-grep/cli": {
-        "latest": "0.51.3",
+        "latest": "0.51.4",
         "usedBy": [
           "opencode"
         ]
       },
       "@aws-crypto/sha256-js": {
-        "latest": "6.0.0",
+        "latest": "6.0.1",
         "usedBy": [
           "claude-code"
         ]
       },
       "@aws-sdk/client-bedrock-runtime": {
-        "latest": "3.1189.0",
+        "latest": "3.1191.0",
         "usedBy": [
           "claude-code",
           "cline",
@@ -5788,31 +5931,31 @@
         ]
       },
       "@aws-sdk/client-s3": {
-        "latest": "3.1189.0",
+        "latest": "3.1191.0",
         "usedBy": [
           "kilo-code"
         ]
       },
       "@aws-sdk/client-sagemaker-runtime": {
-        "latest": "3.1189.0",
+        "latest": "3.1191.0",
         "usedBy": [
           "continue"
         ]
       },
       "@aws-sdk/credential-provider-ini": {
-        "latest": "3.973.35",
+        "latest": "3.974.0",
         "usedBy": [
           "kilo-code"
         ]
       },
       "@aws-sdk/credential-provider-node": {
-        "latest": "3.972.102",
+        "latest": "3.973.0",
         "usedBy": [
           "codex"
         ]
       },
       "@aws-sdk/credential-providers": {
-        "latest": "3.1189.0",
+        "latest": "3.1191.0",
         "usedBy": [
           "claude-code",
           "cline",
@@ -5846,9 +5989,8 @@
         ]
       },
       "@babel/core": {
-        "latest": "8.1.7",
+        "latest": "8.1.8",
         "usedBy": [
-          "codex",
           "kilo-code",
           "opencode"
         ]
@@ -5856,19 +5998,17 @@
       "@babel/preset-env": {
         "latest": "8.1.5",
         "usedBy": [
-          "codex",
           "continue"
         ]
       },
       "@babel/preset-typescript": {
-        "latest": "8.1.5",
+        "latest": "8.1.8",
         "usedBy": [
-          "codex",
           "kilo-code"
         ]
       },
       "@babel/runtime": {
-        "latest": "8.1.7",
+        "latest": "8.1.8",
         "usedBy": [
           "qwen-code"
         ]
@@ -5877,30 +6017,6 @@
         "latest": "1.9.0",
         "usedBy": [
           "cline"
-        ]
-      },
-      "@betteroffice/docx": {
-        "latest": "0.6.1",
-        "usedBy": [
-          "opencode"
-        ]
-      },
-      "@betteroffice/fonts": {
-        "latest": "0.5.0",
-        "usedBy": [
-          "opencode"
-        ]
-      },
-      "@betteroffice/pptx": {
-        "latest": "0.6.1",
-        "usedBy": [
-          "opencode"
-        ]
-      },
-      "@betteroffice/xlsx": {
-        "latest": "0.6.1",
-        "usedBy": [
-          "opencode"
         ]
       },
       "@biomejs/biome": {
@@ -5912,15 +6028,9 @@
         ]
       },
       "@blaxel/core": {
-        "latest": "0.3.42",
+        "latest": "0.3.47",
         "usedBy": [
           "openai-agents"
-        ]
-      },
-      "@brendonovich/vite-plugin-opencode": {
-        "latest": "0.1.5",
-        "usedBy": [
-          "opencode"
         ]
       },
       "@bufbuild/buf": {
@@ -5959,37 +6069,37 @@
         ]
       },
       "@chat-adapter/discord": {
-        "latest": "4.48.0",
+        "latest": "4.49.0",
         "usedBy": [
           "cline"
         ]
       },
       "@chat-adapter/gchat": {
-        "latest": "4.48.0",
+        "latest": "4.49.0",
         "usedBy": [
           "cline"
         ]
       },
       "@chat-adapter/linear": {
-        "latest": "4.48.0",
+        "latest": "4.49.0",
         "usedBy": [
           "cline"
         ]
       },
       "@chat-adapter/slack": {
-        "latest": "4.48.0",
+        "latest": "4.49.0",
         "usedBy": [
           "cline"
         ]
       },
       "@chat-adapter/telegram": {
-        "latest": "4.48.0",
+        "latest": "4.49.0",
         "usedBy": [
           "cline"
         ]
       },
       "@chat-adapter/whatsapp": {
-        "latest": "4.48.0",
+        "latest": "4.49.0",
         "usedBy": [
           "cline"
         ]
@@ -6009,13 +6119,13 @@
         ]
       },
       "@cloudflare/build-output-utils": {
-        "latest": "1.0.2",
+        "latest": "1.0.3",
         "usedBy": [
           "opencode"
         ]
       },
       "@cloudflare/config": {
-        "latest": "1.1.1",
+        "latest": "1.2.0",
         "usedBy": [
           "opencode"
         ]
@@ -6028,7 +6138,7 @@
         ]
       },
       "@cloudflare/workers-types": {
-        "latest": "5.20261210.1",
+        "latest": "5.20261214.1",
         "usedBy": [
           "claude-code",
           "codex",
@@ -6134,37 +6244,19 @@
         ]
       },
       "@daytonaio/sdk": {
-        "latest": "0.240.0",
+        "latest": "0.241.0",
         "usedBy": [
           "openai-agents"
         ]
       },
-      "@dnd-kit/abstract": {
-        "latest": "0.5.4",
-        "usedBy": [
-          "opencode"
-        ]
-      },
-      "@dnd-kit/dom": {
-        "latest": "0.5.4",
-        "usedBy": [
-          "opencode"
-        ]
-      },
-      "@dnd-kit/solid": {
-        "latest": "0.5.4",
-        "usedBy": [
-          "opencode"
-        ]
-      },
       "@docsearch/css": {
-        "latest": "5.2.0",
+        "latest": "5.3.0",
         "usedBy": [
           "kilo-code"
         ]
       },
       "@docsearch/js": {
-        "latest": "5.2.0",
+        "latest": "5.3.0",
         "usedBy": [
           "kilo-code"
         ]
@@ -6263,55 +6355,55 @@
         ]
       },
       "@electron-forge/cli": {
-        "latest": "8.0.1",
+        "latest": "8.1.1",
         "usedBy": [
           "goose"
         ]
       },
       "@electron-forge/maker-deb": {
-        "latest": "8.0.1",
+        "latest": "8.1.1",
         "usedBy": [
           "goose"
         ]
       },
       "@electron-forge/maker-flatpak": {
-        "latest": "8.0.1",
+        "latest": "8.1.1",
         "usedBy": [
           "goose"
         ]
       },
       "@electron-forge/maker-rpm": {
-        "latest": "8.0.1",
+        "latest": "8.1.1",
         "usedBy": [
           "goose"
         ]
       },
       "@electron-forge/maker-squirrel": {
-        "latest": "8.0.1",
+        "latest": "8.1.1",
         "usedBy": [
           "goose"
         ]
       },
       "@electron-forge/maker-zip": {
-        "latest": "8.0.1",
+        "latest": "8.1.1",
         "usedBy": [
           "goose"
         ]
       },
       "@electron-forge/plugin-auto-unpack-natives": {
-        "latest": "8.0.1",
+        "latest": "8.1.1",
         "usedBy": [
           "goose"
         ]
       },
       "@electron-forge/plugin-fuses": {
-        "latest": "8.0.1",
+        "latest": "8.1.1",
         "usedBy": [
           "goose"
         ]
       },
       "@electron-forge/plugin-vite": {
-        "latest": "8.0.1",
+        "latest": "8.1.1",
         "usedBy": [
           "goose"
         ]
@@ -6372,44 +6464,44 @@
         ]
       },
       "@ff-labs/fff-bin-darwin-arm64": {
-        "latest": "0.11.0",
+        "latest": "0.12.1",
         "usedBy": [
           "opencode"
         ]
       },
       "@ff-labs/fff-bin-linux-arm64-gnu": {
-        "latest": "0.11.0",
+        "latest": "0.12.1",
         "usedBy": [
           "opencode"
         ]
       },
       "@ff-labs/fff-bin-linux-x64-gnu": {
-        "latest": "0.11.0",
+        "latest": "0.12.1",
         "usedBy": [
           "opencode"
         ]
       },
       "@ff-labs/fff-bin-win32-arm64": {
-        "latest": "0.11.0",
+        "latest": "0.12.1",
         "usedBy": [
           "opencode"
         ]
       },
       "@ff-labs/fff-bin-win32-x64": {
-        "latest": "0.11.0",
+        "latest": "0.12.1",
         "usedBy": [
           "opencode"
         ]
       },
       "@ff-labs/fff-bun": {
-        "latest": "0.11.0",
+        "latest": "0.12.1",
         "usedBy": [
           "kilo-code",
           "opencode"
         ]
       },
       "@ff-labs/fff-node": {
-        "latest": "0.11.0",
+        "latest": "0.12.1",
         "usedBy": [
           "opencode"
         ]
@@ -6458,7 +6550,7 @@
         ]
       },
       "@formatjs/cli": {
-        "latest": "6.23.4",
+        "latest": "6.23.8",
         "usedBy": [
           "goose"
         ]
@@ -6482,7 +6574,7 @@
         ]
       },
       "@github/copilot": {
-        "latest": "1.0.125",
+        "latest": "1.0.128",
         "usedBy": [
           "github-copilot"
         ]
@@ -6530,19 +6622,19 @@
         ]
       },
       "@google-cloud/pubsub": {
-        "latest": "6.5.0",
+        "latest": "6.5.1",
         "usedBy": [
           "gemini-cli"
         ]
       },
       "@google-cloud/storage": {
-        "latest": "9.0.0",
+        "latest": "9.1.0",
         "usedBy": [
           "gemini-cli"
         ]
       },
       "@google/genai": {
-        "latest": "3.9.0",
+        "latest": "3.10.0",
         "usedBy": [
           "cline",
           "continue",
@@ -6647,14 +6739,14 @@
         ]
       },
       "@hono/node-server": {
-        "latest": "2.1.11",
+        "latest": "2.1.13",
         "usedBy": [
           "gemini-cli",
           "qwen-code"
         ]
       },
       "@hono/standard-validator": {
-        "latest": "0.4.1",
+        "latest": "0.4.2",
         "usedBy": [
           "kilo-code"
         ]
@@ -6666,7 +6758,7 @@
         ]
       },
       "@hookform/resolvers": {
-        "latest": "7.0.15",
+        "latest": "7.0.21",
         "usedBy": [
           "gptme"
         ]
@@ -6775,7 +6867,7 @@
         ]
       },
       "@kobalte/core": {
-        "latest": "2.1.0",
+        "latest": "2.1.1",
         "usedBy": [
           "kilo-code",
           "opencode"
@@ -6788,7 +6880,7 @@
         ]
       },
       "@larksuiteoapi/node-sdk": {
-        "latest": "1.77.0",
+        "latest": "1.78.0",
         "usedBy": [
           "qwen-code"
         ]
@@ -6800,7 +6892,7 @@
         ]
       },
       "@letta-ai/letta-agent-sdk": {
-        "latest": "0.8.93",
+        "latest": "0.8.98",
         "usedBy": [
           "letta-code"
         ]
@@ -6818,13 +6910,13 @@
         ]
       },
       "@lottiefiles/dotlottie-web": {
-        "latest": "0.83.2",
+        "latest": "0.84.0",
         "usedBy": [
           "kilo-code"
         ]
       },
       "@lydell/node-pty": {
-        "latest": "1.2.0-beta.18",
+        "latest": "1.2.0-beta.19",
         "usedBy": [
           "gemini-cli",
           "kilo-code",
@@ -6833,7 +6925,7 @@
         ]
       },
       "@lydell/node-pty-darwin-arm64": {
-        "latest": "1.2.0-beta.18",
+        "latest": "1.2.0-beta.19",
         "usedBy": [
           "gemini-cli",
           "opencode",
@@ -6841,7 +6933,7 @@
         ]
       },
       "@lydell/node-pty-darwin-x64": {
-        "latest": "1.2.0-beta.18",
+        "latest": "1.2.0-beta.19",
         "usedBy": [
           "gemini-cli",
           "opencode",
@@ -6849,14 +6941,14 @@
         ]
       },
       "@lydell/node-pty-linux-arm64": {
-        "latest": "1.2.0-beta.18",
+        "latest": "1.2.0-beta.19",
         "usedBy": [
           "opencode",
           "qwen-code"
         ]
       },
       "@lydell/node-pty-linux-x64": {
-        "latest": "1.2.0-beta.18",
+        "latest": "1.2.0-beta.19",
         "usedBy": [
           "gemini-cli",
           "opencode",
@@ -6864,7 +6956,7 @@
         ]
       },
       "@lydell/node-pty-win32-arm64": {
-        "latest": "1.2.0-beta.18",
+        "latest": "1.2.0-beta.19",
         "usedBy": [
           "gemini-cli",
           "opencode",
@@ -6872,7 +6964,7 @@
         ]
       },
       "@lydell/node-pty-win32-x64": {
-        "latest": "1.2.0-beta.18",
+        "latest": "1.2.0-beta.19",
         "usedBy": [
           "gemini-cli",
           "opencode",
@@ -6910,7 +7002,7 @@
         ]
       },
       "@microlink/react-json-view": {
-        "latest": "1.31.58",
+        "latest": "1.31.59",
         "usedBy": [
           "openhands"
         ]
@@ -6934,7 +7026,7 @@
         ]
       },
       "@microsoft/tui-test": {
-        "latest": "0.1.1",
+        "latest": "0.1.2",
         "usedBy": [
           "cline"
         ]
@@ -7006,7 +7098,7 @@
         ]
       },
       "@nestjs/common": {
-        "latest": "12.6.3",
+        "latest": "12.7.2",
         "usedBy": [
           "continue"
         ]
@@ -7135,7 +7227,7 @@
         ]
       },
       "@openai/codex-sdk": {
-        "latest": "0.177.3",
+        "latest": "0.178.0",
         "usedBy": [
           "openai-agents"
         ]
@@ -7207,7 +7299,7 @@
         ]
       },
       "@openhands/typescript-client": {
-        "latest": "1.69.0",
+        "latest": "1.72.0",
         "usedBy": [
           "openhands"
         ]
@@ -7436,7 +7528,7 @@
         ]
       },
       "@opentui/core": {
-        "latest": "0.9.17",
+        "latest": "0.9.18",
         "usedBy": [
           "cline",
           "grok-cli",
@@ -7446,14 +7538,14 @@
         ]
       },
       "@opentui/keymap": {
-        "latest": "0.9.17",
+        "latest": "0.9.18",
         "usedBy": [
           "kilo-code",
           "opencode"
         ]
       },
       "@opentui/react": {
-        "latest": "0.9.17",
+        "latest": "0.9.18",
         "usedBy": [
           "cline",
           "grok-cli",
@@ -7461,7 +7553,7 @@
         ]
       },
       "@opentui/solid": {
-        "latest": "0.9.17",
+        "latest": "0.9.18",
         "usedBy": [
           "kilo-code",
           "opencode"
@@ -7480,7 +7572,7 @@
         ]
       },
       "@oxlint/plugins": {
-        "latest": "1.97.0",
+        "latest": "1.98.0",
         "usedBy": [
           "opencode"
         ]
@@ -7580,7 +7672,6 @@
       "@pierre/trees": {
         "latest": "1.3.0",
         "usedBy": [
-          "opencode",
           "qwen-code"
         ]
       },
@@ -7807,7 +7898,7 @@
         ]
       },
       "@remotion/cli": {
-        "latest": "4.0.549",
+        "latest": "4.0.550",
         "usedBy": [
           "kilo-code"
         ]
@@ -7819,13 +7910,13 @@
         ]
       },
       "@rive-app/react-webgl2": {
-        "latest": "4.43.0",
+        "latest": "4.44.0",
         "usedBy": [
           "cline"
         ]
       },
       "@rollup/plugin-commonjs": {
-        "latest": "29.1.1",
+        "latest": "29.1.2",
         "usedBy": [
           "claude-code"
         ]
@@ -7837,19 +7928,19 @@
         ]
       },
       "@rollup/rollup-linux-arm64-gnu": {
-        "latest": "4.70.2",
+        "latest": "4.71.1",
         "usedBy": [
           "cline"
         ]
       },
       "@rollup/rollup-linux-x64-gnu": {
-        "latest": "4.70.2",
+        "latest": "4.71.1",
         "usedBy": [
           "cline"
         ]
       },
       "@rollup/rollup-win32-x64-msvc": {
-        "latest": "4.70.2",
+        "latest": "4.71.1",
         "usedBy": [
           "cline"
         ]
@@ -7903,37 +7994,37 @@
         ]
       },
       "@semantic-release/changelog": {
-        "latest": "7.0.0",
+        "latest": "8.0.0",
         "usedBy": [
           "continue"
         ]
       },
       "@semantic-release/commit-analyzer": {
-        "latest": "13.0.1",
+        "latest": "14.0.0",
         "usedBy": [
           "continue"
         ]
       },
       "@semantic-release/git": {
-        "latest": "11.0.1",
+        "latest": "12.0.0",
         "usedBy": [
           "continue"
         ]
       },
       "@semantic-release/github": {
-        "latest": "12.0.11",
+        "latest": "13.0.0",
         "usedBy": [
           "continue"
         ]
       },
       "@semantic-release/npm": {
-        "latest": "13.2.0",
+        "latest": "14.0.0",
         "usedBy": [
           "continue"
         ]
       },
       "@semantic-release/release-notes-generator": {
-        "latest": "14.1.1",
+        "latest": "15.0.1",
         "usedBy": [
           "continue"
         ]
@@ -8009,7 +8100,7 @@
         ]
       },
       "@slack/bolt": {
-        "latest": "5.2.0",
+        "latest": "5.2.1",
         "usedBy": [
           "letta-code"
         ]
@@ -8109,12 +8200,6 @@
           "opencode"
         ]
       },
-      "@solid-primitives/keyed": {
-        "latest": "3.0.0",
-        "usedBy": [
-          "opencode"
-        ]
-      },
       "@solid-primitives/lifecycle": {
         "latest": "1.0.1",
         "usedBy": [
@@ -8144,8 +8229,7 @@
       "@solid-primitives/scheduled": {
         "latest": "2.1.0",
         "usedBy": [
-          "kilo-code",
-          "opencode"
+          "kilo-code"
         ]
       },
       "@solid-primitives/storage": {
@@ -8190,51 +8274,51 @@
         ]
       },
       "@storybook/addon-a11y": {
-        "latest": "11.0.5",
+        "latest": "11.0.7",
         "usedBy": [
           "cline",
           "kilo-code"
         ]
       },
       "@storybook/addon-docs": {
-        "latest": "11.0.5",
+        "latest": "11.0.7",
         "usedBy": [
           "cline",
           "kilo-code"
         ]
       },
       "@storybook/addon-links": {
-        "latest": "11.0.5",
+        "latest": "11.0.7",
         "usedBy": [
           "kilo-code"
         ]
       },
       "@storybook/addon-onboarding": {
-        "latest": "11.0.5",
+        "latest": "11.0.7",
         "usedBy": [
           "kilo-code"
         ]
       },
       "@storybook/addon-themes": {
-        "latest": "11.0.5",
+        "latest": "11.0.7",
         "usedBy": [
           "kilo-code"
         ]
       },
       "@storybook/addon-vitest": {
-        "latest": "11.0.5",
+        "latest": "11.0.7",
         "usedBy": [
           "kilo-code"
         ]
       },
       "@storybook/react-vite": {
-        "latest": "11.0.5",
+        "latest": "11.0.7",
         "usedBy": [
           "cline"
         ]
       },
       "@streamdown/cjk": {
-        "latest": "1.0.6",
+        "latest": "1.0.7",
         "usedBy": [
           "cline"
         ]
@@ -8271,14 +8355,14 @@
         ]
       },
       "@swc/core": {
-        "latest": "1.16.30",
+        "latest": "1.16.31",
         "usedBy": [
           "codex",
           "continue"
         ]
       },
       "@swc/core-linux-x64-gnu": {
-        "latest": "1.16.30",
+        "latest": "1.16.31",
         "usedBy": [
           "cline"
         ]
@@ -8355,21 +8439,15 @@
         ]
       },
       "@tanstack/react-virtual": {
-        "latest": "3.14.34",
+        "latest": "3.15.1",
         "usedBy": [
           "gptme",
           "openhands",
           "qwen-code"
         ]
       },
-      "@tanstack/solid-query": {
-        "latest": "5.108.7",
-        "usedBy": [
-          "opencode"
-        ]
-      },
       "@tanstack/solid-virtual": {
-        "latest": "3.13.61",
+        "latest": "3.14.1",
         "usedBy": [
           "kilo-code",
           "opencode"
@@ -8382,7 +8460,7 @@
         ]
       },
       "@tauri-apps/cli": {
-        "latest": "2.13.0",
+        "latest": "2.13.1",
         "usedBy": [
           "gptme",
           "qwen-code"
@@ -9112,7 +9190,7 @@
         ]
       },
       "@types/react": {
-        "latest": "19.3.3",
+        "latest": "19.3.4",
         "usedBy": [
           "cline",
           "codex",
@@ -9306,7 +9384,7 @@
         ]
       },
       "@types/which": {
-        "latest": "3.0.4",
+        "latest": "3.0.5",
         "usedBy": [
           "kilo-code",
           "opencode"
@@ -9352,7 +9430,7 @@
         ]
       },
       "@typescript-eslint/eslint-plugin": {
-        "latest": "8.75.0",
+        "latest": "8.76.0",
         "usedBy": [
           "acp",
           "claude-code",
@@ -9365,7 +9443,7 @@
         ]
       },
       "@typescript-eslint/parser": {
-        "latest": "8.75.0",
+        "latest": "8.76.0",
         "usedBy": [
           "acp",
           "claude-code",
@@ -9378,13 +9456,13 @@
         ]
       },
       "@typescript-eslint/typescript-estree": {
-        "latest": "8.75.0",
+        "latest": "8.76.0",
         "usedBy": [
           "github-copilot"
         ]
       },
       "@typescript-eslint/utils": {
-        "latest": "8.75.0",
+        "latest": "8.76.0",
         "usedBy": [
           "qwen-code"
         ]
@@ -9604,7 +9682,7 @@
         ]
       },
       "@workos-inc/node": {
-        "latest": "12.5.0",
+        "latest": "12.6.0",
         "usedBy": [
           "continue"
         ]
@@ -9707,10 +9785,9 @@
         ]
       },
       "@zip.js/zip.js": {
-        "latest": "2.25.1",
+        "latest": "2.27.0",
         "usedBy": [
-          "kilo-code",
-          "opencode"
+          "kilo-code"
         ]
       },
       "acorn": {
@@ -9740,7 +9817,7 @@
         ]
       },
       "agent-browser": {
-        "latest": "0.45.0",
+        "latest": "0.45.1",
         "usedBy": [
           "github-copilot"
         ]
@@ -9752,7 +9829,7 @@
         ]
       },
       "ai": {
-        "latest": "7.1.5",
+        "latest": "7.1.7",
         "usedBy": [
           "cline",
           "codex",
@@ -9770,7 +9847,7 @@
         ]
       },
       "ai-sdk-provider-claude-code": {
-        "latest": "4.6.1",
+        "latest": "4.7.0",
         "usedBy": [
           "cline"
         ]
@@ -9839,12 +9916,6 @@
           "cline"
         ]
       },
-      "app-builder-lib": {
-        "latest": "26.18.0",
-        "usedBy": [
-          "opencode"
-        ]
-      },
       "applicationinsights": {
         "latest": "3.17.1",
         "usedBy": [
@@ -9906,12 +9977,6 @@
           "qwen-code"
         ]
       },
-      "babel-loader": {
-        "latest": "10.1.1",
-        "usedBy": [
-          "codex"
-        ]
-      },
       "babel-preset-solid": {
         "latest": "1.9.19",
         "usedBy": [
@@ -9962,7 +10027,7 @@
         ]
       },
       "brace-expansion": {
-        "latest": "5.1.4",
+        "latest": "5.1.5",
         "usedBy": [
           "codex",
           "gemini-cli",
@@ -10038,7 +10103,7 @@
         ]
       },
       "chat": {
-        "latest": "4.48.0",
+        "latest": "4.49.0",
         "usedBy": [
           "cline"
         ]
@@ -10072,7 +10137,7 @@
         ]
       },
       "chromium-bidi": {
-        "latest": "161.0.8216-0",
+        "latest": "161.0.8217-2",
         "usedBy": [
           "kilo-code"
         ]
@@ -10154,7 +10219,7 @@
         ]
       },
       "command-exists": {
-        "latest": "1.2.9",
+        "latest": "1.2.10",
         "usedBy": [
           "gemini-cli",
           "qwen-code"
@@ -10176,18 +10241,6 @@
           "continue",
           "gemini-cli",
           "qwen-code"
-        ]
-      },
-      "commonmark": {
-        "latest": "0.31.2",
-        "usedBy": [
-          "opencode"
-        ]
-      },
-      "commonmark-spec": {
-        "latest": "0.31.2",
-        "usedBy": [
-          "opencode"
         ]
       },
       "compare-versions": {
@@ -10236,7 +10289,7 @@
         ]
       },
       "cronstrue": {
-        "latest": "3.68.0",
+        "latest": "3.70.0",
         "usedBy": [
           "goose"
         ]
@@ -10338,12 +10391,6 @@
         "latest": "2.1.2",
         "usedBy": [
           "github-copilot-cli"
-        ]
-      },
-      "devtools-protocol": {
-        "latest": "0.0.1770789",
-        "usedBy": [
-          "opencode"
         ]
       },
       "diff": {
@@ -10455,7 +10502,7 @@
         ]
       },
       "e2b": {
-        "latest": "2.67.1",
+        "latest": "2.68.0",
         "usedBy": [
           "openai-agents"
         ]
@@ -10485,7 +10532,6 @@
         "usedBy": [
           "github-copilot",
           "goose",
-          "opencode",
           "openhands",
           "qwen-code"
         ]
@@ -10494,15 +10540,8 @@
         "latest": "26.18.0",
         "usedBy": [
           "goose",
-          "opencode",
           "openhands",
           "qwen-code"
-        ]
-      },
-      "electron-context-menu": {
-        "latest": "5.1.0",
-        "usedBy": [
-          "opencode"
         ]
       },
       "electron-devtools-installer": {
@@ -10514,8 +10553,7 @@
       "electron-log": {
         "latest": "5.4.4",
         "usedBy": [
-          "goose",
-          "opencode"
+          "goose"
         ]
       },
       "electron-squirrel-startup": {
@@ -10527,14 +10565,7 @@
       "electron-updater": {
         "latest": "6.8.11",
         "usedBy": [
-          "goose",
-          "opencode"
-        ]
-      },
-      "electron-vite": {
-        "latest": "6.0.0",
-        "usedBy": [
-          "opencode"
+          "goose"
         ]
       },
       "electron-window-state": {
@@ -10562,7 +10593,7 @@
         ]
       },
       "es-module-lexer": {
-        "latest": "3.0.5",
+        "latest": "3.0.6",
         "usedBy": [
           "gemini-cli"
         ]
@@ -10693,13 +10724,13 @@
         ]
       },
       "eslint-plugin-import-x": {
-        "latest": "4.20.1",
+        "latest": "4.20.3",
         "usedBy": [
           "openhands"
         ]
       },
       "eslint-plugin-jsdoc": {
-        "latest": "65.8.0",
+        "latest": "65.8.4",
         "usedBy": [
           "github-copilot"
         ]
@@ -10735,7 +10766,7 @@
         ]
       },
       "eslint-plugin-oxlint": {
-        "latest": "1.97.0",
+        "latest": "1.98.0",
         "usedBy": [
           "qwen-code"
         ]
@@ -10783,7 +10814,7 @@
         ]
       },
       "eslint-plugin-unicorn": {
-        "latest": "80.0.0",
+        "latest": "81.0.2",
         "usedBy": [
           "mcp"
         ]
@@ -10893,13 +10924,13 @@
         ]
       },
       "fastify": {
-        "latest": "5.12.9",
+        "latest": "5.12.10",
         "usedBy": [
           "kilo-code"
         ]
       },
       "fastq": {
-        "latest": "1.20.3",
+        "latest": "1.20.5",
         "usedBy": [
           "github-copilot"
         ]
@@ -10910,12 +10941,6 @@
           "continue",
           "gemini-cli",
           "qwen-code"
-        ]
-      },
-      "ffi-rs": {
-        "latest": "1.3.7",
-        "usedBy": [
-          "opencode"
         ]
       },
       "fflate": {
@@ -10937,7 +10962,7 @@
         ]
       },
       "firebase": {
-        "latest": "13.5.0",
+        "latest": "13.5.1",
         "usedBy": [
           "cline"
         ]
@@ -10961,7 +10986,7 @@
         ]
       },
       "framer-motion": {
-        "latest": "15.0.2",
+        "latest": "15.0.3",
         "usedBy": [
           "cline",
           "goose",
@@ -11042,7 +11067,7 @@
         ]
       },
       "glob": {
-        "latest": "15.0.3",
+        "latest": "15.0.5",
         "usedBy": [
           "cline",
           "continue",
@@ -11079,7 +11104,7 @@
         ]
       },
       "google-auth-library": {
-        "latest": "11.4.0",
+        "latest": "11.4.1",
         "usedBy": [
           "claude-code",
           "codex",
@@ -11165,7 +11190,7 @@
         ]
       },
       "highlight.js": {
-        "latest": "11.12.0",
+        "latest": "11.13.0",
         "usedBy": [
           "continue",
           "gemini-cli",
@@ -11180,7 +11205,7 @@
         ]
       },
       "hono": {
-        "latest": "5.0.2",
+        "latest": "5.0.3",
         "usedBy": [
           "gemini-cli",
           "kilo-code",
@@ -11281,7 +11306,7 @@
         ]
       },
       "i18next": {
-        "latest": "27.2.12",
+        "latest": "27.2.13",
         "usedBy": [
           "openhands"
         ]
@@ -11316,7 +11341,7 @@
         ]
       },
       "ignore": {
-        "latest": "7.0.17",
+        "latest": "7.0.18",
         "usedBy": [
           "cline",
           "continue",
@@ -11333,13 +11358,13 @@
         ]
       },
       "image-size": {
-        "latest": "2.3.0",
+        "latest": "2.4.0",
         "usedBy": [
           "cline"
         ]
       },
       "imapflow": {
-        "latest": "2.12.2",
+        "latest": "2.15.0",
         "usedBy": [
           "qwen-code"
         ]
@@ -11431,7 +11456,7 @@
         ]
       },
       "isbot": {
-        "latest": "5.2.5",
+        "latest": "5.2.6",
         "usedBy": [
           "openhands"
         ]
@@ -11508,7 +11533,7 @@
         ]
       },
       "jsdom": {
-        "latest": "31.2.0",
+        "latest": "31.3.0",
         "usedBy": [
           "cline",
           "continue",
@@ -11613,7 +11638,7 @@
         ]
       },
       "knip": {
-        "latest": "6.55.0",
+        "latest": "6.56.2",
         "usedBy": [
           "goose",
           "gptme",
@@ -11634,15 +11659,9 @@
         ]
       },
       "lefthook": {
-        "latest": "2.3.2",
+        "latest": "2.3.3",
         "usedBy": [
           "mcp"
-        ]
-      },
-      "lighthouse": {
-        "latest": "13.8.0",
-        "usedBy": [
-          "opencode"
         ]
       },
       "lightningcss-linux-x64-gnu": {
@@ -11721,7 +11740,7 @@
         ]
       },
       "lucide-react": {
-        "latest": "1.91.0",
+        "latest": "1.93.0",
         "usedBy": [
           "cline",
           "continue",
@@ -11732,7 +11751,7 @@
         ]
       },
       "lucide-solid": {
-        "latest": "1.91.0",
+        "latest": "1.93.0",
         "usedBy": [
           "kilo-code"
         ]
@@ -11757,14 +11776,13 @@
         ]
       },
       "magic-string": {
-        "latest": "1.4.5",
+        "latest": "1.5.0",
         "usedBy": [
-          "cline",
-          "opencode"
+          "cline"
         ]
       },
       "mailparser": {
-        "latest": "3.15.4",
+        "latest": "3.15.5",
         "usedBy": [
           "qwen-code"
         ]
@@ -11777,14 +11795,14 @@
         ]
       },
       "markdown-it": {
-        "latest": "15.0.3",
+        "latest": "15.1.0",
         "usedBy": [
           "github-copilot",
           "qwen-code"
         ]
       },
       "marked": {
-        "latest": "18.4.1",
+        "latest": "18.4.2",
         "usedBy": [
           "cline",
           "gemini-cli",
@@ -11843,18 +11861,6 @@
           "qwen-code"
         ]
       },
-      "micromark": {
-        "latest": "4.0.3",
-        "usedBy": [
-          "opencode"
-        ]
-      },
-      "micromark-extension-gfm": {
-        "latest": "3.0.0",
-        "usedBy": [
-          "opencode"
-        ]
-      },
       "mime": {
         "latest": "4.1.2",
         "usedBy": [
@@ -11870,13 +11876,13 @@
         ]
       },
       "miniflare": {
-        "latest": "5.20261208.1",
+        "latest": "5.20261210.0",
         "usedBy": [
           "opencode"
         ]
       },
       "minimatch": {
-        "latest": "11.0.12",
+        "latest": "11.0.13",
         "usedBy": [
           "claude-code",
           "cline",
@@ -11905,7 +11911,7 @@
         ]
       },
       "mint": {
-        "latest": "4.3.166",
+        "latest": "4.3.176",
         "usedBy": [
           "acp"
         ]
@@ -11989,14 +11995,14 @@
         ]
       },
       "motion": {
-        "latest": "15.0.2",
+        "latest": "15.0.3",
         "usedBy": [
           "cline",
           "kilo-code"
         ]
       },
       "motion-dom": {
-        "latest": "15.0.2",
+        "latest": "15.0.3",
         "usedBy": [
           "kilo-code"
         ]
@@ -12008,7 +12014,7 @@
         ]
       },
       "msw": {
-        "latest": "3.0.10",
+        "latest": "3.0.11",
         "usedBy": [
           "gemini-cli",
           "openhands",
@@ -12040,7 +12046,7 @@
         ]
       },
       "next": {
-        "latest": "16.5.1",
+        "latest": "16.5.2",
         "usedBy": [
           "codex",
           "continue",
@@ -12144,7 +12150,7 @@
         ]
       },
       "nodemailer": {
-        "latest": "10.6.6",
+        "latest": "10.6.7",
         "usedBy": [
           "qwen-code"
         ]
@@ -12222,13 +12228,13 @@
         ]
       },
       "open-graph-scraper": {
-        "latest": "6.14.0",
+        "latest": "6.14.1",
         "usedBy": [
           "cline"
         ]
       },
       "openai": {
-        "latest": "7.74.0",
+        "latest": "7.76.0",
         "usedBy": [
           "cline",
           "continue",
@@ -12258,7 +12264,7 @@
         ]
       },
       "opencode-poe-auth": {
-        "latest": "0.0.4",
+        "latest": "0.0.6",
         "usedBy": [
           "kilo-code"
         ]
@@ -12289,13 +12295,13 @@
         ]
       },
       "oxfmt": {
-        "latest": "0.82.0",
+        "latest": "0.83.0",
         "usedBy": [
           "codex"
         ]
       },
       "oxlint": {
-        "latest": "1.97.0",
+        "latest": "1.98.0",
         "usedBy": [
           "codex",
           "kilo-code",
@@ -12398,12 +12404,6 @@
           "qwen-code"
         ]
       },
-      "pele": {
-        "latest": "1.13.0",
-        "usedBy": [
-          "opencode"
-        ]
-      },
       "pg": {
         "latest": "8.23.1",
         "usedBy": [
@@ -12459,7 +12459,7 @@
         ]
       },
       "plist": {
-        "latest": "5.1.3",
+        "latest": "5.2.2",
         "usedBy": [
           "continue"
         ]
@@ -12488,7 +12488,7 @@
         ]
       },
       "postcss-prefix-selector": {
-        "latest": "2.2.1",
+        "latest": "2.3.0",
         "usedBy": [
           "openhands"
         ]
@@ -12500,7 +12500,7 @@
         ]
       },
       "posthog-js": {
-        "latest": "1.458.9",
+        "latest": "1.464.0",
         "usedBy": [
           "cline",
           "kilo-code",
@@ -12508,7 +12508,7 @@
         ]
       },
       "posthog-node": {
-        "latest": "6.9.0",
+        "latest": "6.10.1",
         "usedBy": [
           "cline",
           "kilo-code"
@@ -12527,7 +12527,7 @@
         ]
       },
       "prettier": {
-        "latest": "3.10.2",
+        "latest": "3.10.3",
         "usedBy": [
           "acp",
           "claude-code",
@@ -12614,7 +12614,7 @@
         ]
       },
       "psychoscript": {
-        "latest": "0.19.0",
+        "latest": "0.20.0",
         "usedBy": [
           "opencode"
         ]
@@ -12635,7 +12635,7 @@
         ]
       },
       "puppeteer": {
-        "latest": "26.1.0",
+        "latest": "26.2.0",
         "usedBy": [
           "codex",
           "continue"
@@ -12649,16 +12649,10 @@
         ]
       },
       "puppeteer-core": {
-        "latest": "26.1.0",
+        "latest": "26.2.0",
         "usedBy": [
           "cline",
           "gemini-cli"
-        ]
-      },
-      "qr-scanner": {
-        "latest": "1.4.2",
-        "usedBy": [
-          "opencode"
         ]
       },
       "qrcode": {
@@ -12666,6 +12660,12 @@
         "usedBy": [
           "kilo-code",
           "qwen-code"
+        ]
+      },
+      "qrcode-generator": {
+        "latest": "2.0.4",
+        "usedBy": [
+          "openhands"
         ]
       },
       "qrcode-terminal": {
@@ -12696,7 +12696,7 @@
         ]
       },
       "quickjs-wasi": {
-        "latest": "3.7.1",
+        "latest": "3.10.0",
         "usedBy": [
           "qwen-code"
         ]
@@ -12744,7 +12744,7 @@
         ]
       },
       "react-devtools-core": {
-        "latest": "8.0.0",
+        "latest": "8.0.1",
         "usedBy": [
           "cline",
           "gemini-cli",
@@ -12849,7 +12849,7 @@
         ]
       },
       "react-resizable-panels": {
-        "latest": "4.27.3",
+        "latest": "4.27.4",
         "usedBy": [
           "gptme",
           "qwen-code"
@@ -13047,7 +13047,7 @@
         ]
       },
       "remark-cjk-friendly": {
-        "latest": "2.3.4",
+        "latest": "2.3.5",
         "usedBy": [
           "qwen-code"
         ]
@@ -13110,7 +13110,7 @@
         ]
       },
       "remotion": {
-        "latest": "4.0.549",
+        "latest": "4.0.550",
         "usedBy": [
           "kilo-code"
         ]
@@ -13128,7 +13128,7 @@
         ]
       },
       "rimraf": {
-        "latest": "6.1.4",
+        "latest": "6.1.5",
         "usedBy": [
           "cline",
           "continue",
@@ -13143,13 +13143,13 @@
         ]
       },
       "rolldown": {
-        "latest": "1.5.0",
+        "latest": "1.5.1",
         "usedBy": [
           "claude-code"
         ]
       },
       "rollup": {
-        "latest": "4.70.2",
+        "latest": "4.71.1",
         "usedBy": [
           "claude-code",
           "continue"
@@ -13180,7 +13180,7 @@
         ]
       },
       "satori": {
-        "latest": "0.64.3",
+        "latest": "0.66.1",
         "usedBy": [
           "opencode"
         ]
@@ -13221,13 +13221,13 @@
         ]
       },
       "seroval": {
-        "latest": "1.9.2",
+        "latest": "1.9.4",
         "usedBy": [
           "kilo-code"
         ]
       },
       "seroval-plugins": {
-        "latest": "1.9.0",
+        "latest": "1.9.1",
         "usedBy": [
           "kilo-code"
         ]
@@ -13298,7 +13298,7 @@
         ]
       },
       "simple-icons": {
-        "latest": "16.40.0",
+        "latest": "16.41.0",
         "usedBy": [
           "gptme"
         ]
@@ -13324,7 +13324,7 @@
         ]
       },
       "skills": {
-        "latest": "1.10.1",
+        "latest": "1.11.0",
         "usedBy": [
           "cline"
         ]
@@ -13430,7 +13430,7 @@
         ]
       },
       "storybook": {
-        "latest": "11.0.5",
+        "latest": "11.0.7",
         "usedBy": [
           "cline",
           "kilo-code"
@@ -13443,7 +13443,7 @@
         ]
       },
       "streamdown": {
-        "latest": "2.8.2",
+        "latest": "2.8.3",
         "usedBy": [
           "cline"
         ]
@@ -13528,7 +13528,7 @@
         ]
       },
       "systeminformation": {
-        "latest": "6.0.0",
+        "latest": "6.0.2",
         "usedBy": [
           "continue",
           "gemini-cli"
@@ -13579,7 +13579,7 @@
         ]
       },
       "tar": {
-        "latest": "8.1.8",
+        "latest": "8.1.9",
         "usedBy": [
           "cline",
           "continue",
@@ -13624,12 +13624,6 @@
         "latest": "6.3.7",
         "usedBy": [
           "continue"
-        ]
-      },
-      "tldts": {
-        "latest": "7.6.8",
-        "usedBy": [
-          "opencode"
         ]
       },
       "tokenlens": {
@@ -13715,7 +13709,7 @@
         ]
       },
       "ts-proto": {
-        "latest": "2.24.3",
+        "latest": "2.25.0",
         "usedBy": [
           "cline"
         ]
@@ -13754,13 +13748,13 @@
         ]
       },
       "tsrs": {
-        "latest": "7.1.0-rc.4",
+        "latest": "7.1.0-rc.5",
         "usedBy": [
           "codex"
         ]
       },
       "tsx": {
-        "latest": "4.23.15",
+        "latest": "4.23.16",
         "usedBy": [
           "acp",
           "claude-code",
@@ -13779,7 +13773,7 @@
         ]
       },
       "turbo": {
-        "latest": "2.11.14",
+        "latest": "2.11.16",
         "usedBy": [
           "kilo-code",
           "opencode"
@@ -13796,12 +13790,11 @@
         ]
       },
       "tw-animate-css": {
-        "latest": "1.4.0",
+        "latest": "1.5.0",
         "usedBy": [
           "cline",
           "goose",
           "kilo-code",
-          "opencode",
           "openhands",
           "qwen-code"
         ]
@@ -13859,7 +13852,7 @@
         ]
       },
       "typescript-eslint": {
-        "latest": "8.75.0",
+        "latest": "8.76.0",
         "usedBy": [
           "claude-code",
           "cline",
@@ -13995,7 +13988,7 @@
         ]
       },
       "vercel": {
-        "latest": "69.1.0",
+        "latest": "69.2.0",
         "usedBy": [
           "codex"
         ]
@@ -14019,7 +14012,7 @@
         ]
       },
       "vite": {
-        "latest": "8.4.2",
+        "latest": "8.4.4",
         "usedBy": [
           "claude-code",
           "cline",
@@ -14037,12 +14030,6 @@
         "latest": "3.1.0",
         "usedBy": [
           "kilo-code",
-          "opencode"
-        ]
-      },
-      "vite-plugin-pwa": {
-        "latest": "2.0.0",
-        "usedBy": [
           "opencode"
         ]
       },
@@ -14153,7 +14140,7 @@
         ]
       },
       "web-tree-sitter": {
-        "latest": "0.27.2",
+        "latest": "0.27.3",
         "usedBy": [
           "continue",
           "gemini-cli",
@@ -14178,7 +14165,7 @@
         ]
       },
       "webpack-dev-server": {
-        "latest": "6.2.1",
+        "latest": "6.4.0",
         "usedBy": [
           "codex"
         ]
@@ -14229,7 +14216,7 @@
         ]
       },
       "wrangler": {
-        "latest": "4.173.1",
+        "latest": "4.174.0",
         "usedBy": [
           "claude-code",
           "codex",
@@ -14245,7 +14232,7 @@
         ]
       },
       "ws": {
-        "latest": "8.23.2",
+        "latest": "8.23.3",
         "usedBy": [
           "acp",
           "cline",
@@ -14351,6 +14338,12 @@
       }
     },
     "pypi": {
+      "a2a-sdk": {
+        "latest": "1.4.1",
+        "usedBy": [
+          "openai-agents"
+        ]
+      },
       "agent-client-protocol": {
         "latest": "1.1.0",
         "usedBy": [
@@ -14413,14 +14406,14 @@
         ]
       },
       "anthropic": {
-        "latest": "2.20.0",
+        "latest": "2.21.0",
         "usedBy": [
           "gptme",
           "mcp"
         ]
       },
       "any-llm-sdk": {
-        "latest": "1.58.1",
+        "latest": "1.59.1",
         "usedBy": [
           "openai-agents"
         ]
@@ -14434,7 +14427,7 @@
         ]
       },
       "asgiref": {
-        "latest": "3.13.0",
+        "latest": "3.14.0",
         "usedBy": [
           "aider"
         ]
@@ -14454,13 +14447,13 @@
         ]
       },
       "audioop-lts": {
-        "latest": "0.2.2",
+        "latest": "0.3.1",
         "usedBy": [
           "aider"
         ]
       },
       "authlib": {
-        "latest": "1.9.11",
+        "latest": "1.9.12",
         "usedBy": [
           "mistral-vibe"
         ]
@@ -14486,7 +14479,7 @@
         ]
       },
       "blaxel": {
-        "latest": "0.4.33",
+        "latest": "0.4.34",
         "usedBy": [
           "openai-agents"
         ]
@@ -14504,20 +14497,20 @@
         ]
       },
       "boto3": {
-        "latest": "1.44.23",
+        "latest": "1.45.1",
         "usedBy": [
           "claude-code",
           "openai-agents"
         ]
       },
       "boto3-stubs": {
-        "latest": "1.44.23",
+        "latest": "1.45.1",
         "usedBy": [
           "claude-code"
         ]
       },
       "botocore": {
-        "latest": "1.44.23",
+        "latest": "1.45.1",
         "usedBy": [
           "claude-code"
         ]
@@ -14641,7 +14634,7 @@
         ]
       },
       "croniter": {
-        "latest": "7.0.0",
+        "latest": "8.0.0",
         "usedBy": [
           "mistral-vibe"
         ]
@@ -14662,7 +14655,7 @@
         ]
       },
       "dapr": {
-        "latest": "1.19.0",
+        "latest": "1.19.1",
         "usedBy": [
           "openai-agents"
         ]
@@ -14674,7 +14667,7 @@
         ]
       },
       "datamodel-code-generator": {
-        "latest": "0.111.0",
+        "latest": "0.112.0",
         "usedBy": [
           "codex",
           "mcp"
@@ -14688,7 +14681,7 @@
         ]
       },
       "daytona": {
-        "latest": "2.12.0",
+        "latest": "2.15.0",
         "usedBy": [
           "openai-agents"
         ]
@@ -14719,7 +14712,7 @@
         ]
       },
       "diskcache": {
-        "latest": "5.6.3",
+        "latest": "5.6.4",
         "usedBy": [
           "aider"
         ]
@@ -14767,13 +14760,13 @@
         ]
       },
       "e2b": {
-        "latest": "2.67.1",
+        "latest": "2.68.0",
         "usedBy": [
           "openai-agents"
         ]
       },
       "e2b-code-interpreter": {
-        "latest": "2.11.14",
+        "latest": "2.11.15",
         "usedBy": [
           "openai-agents"
         ]
@@ -14793,7 +14786,7 @@
         ]
       },
       "fastapi": {
-        "latest": "0.168.0",
+        "latest": "0.168.1",
         "usedBy": [
           "aider",
           "openai-agents"
@@ -14806,7 +14799,7 @@
         ]
       },
       "filelock": {
-        "latest": "4.5.2",
+        "latest": "4.6.1",
         "usedBy": [
           "aider",
           "gptme",
@@ -14849,7 +14842,7 @@
         ]
       },
       "flask-socketio": {
-        "latest": "5.7.2",
+        "latest": "5.7.3",
         "usedBy": [
           "swe-agent"
         ]
@@ -14873,7 +14866,7 @@
         ]
       },
       "ghapi": {
-        "latest": "2.1.7",
+        "latest": "2.1.8",
         "usedBy": [
           "swe-agent"
         ]
@@ -14906,13 +14899,13 @@
         ]
       },
       "google-api-core": {
-        "latest": "2.46.1",
+        "latest": "2.46.2",
         "usedBy": [
           "aider"
         ]
       },
       "google-auth": {
-        "latest": "2.63.5",
+        "latest": "2.63.7",
         "usedBy": [
           "aider",
           "claude-code",
@@ -14926,7 +14919,7 @@
         ]
       },
       "google-cloud-core": {
-        "latest": "2.9.1",
+        "latest": "2.9.2",
         "usedBy": [
           "aider"
         ]
@@ -14956,13 +14949,13 @@
         ]
       },
       "google-genai": {
-        "latest": "3.9.0",
+        "latest": "3.10.0",
         "usedBy": [
           "gemini-cli"
         ]
       },
       "google-resumable-media": {
-        "latest": "2.11.0",
+        "latest": "2.11.1",
         "usedBy": [
           "aider"
         ]
@@ -15027,14 +15020,14 @@
         ]
       },
       "grpcio": {
-        "latest": "1.86.0",
+        "latest": "1.86.1",
         "usedBy": [
           "aider",
           "openai-agents"
         ]
       },
       "grpcio-status": {
-        "latest": "1.86.0",
+        "latest": "1.86.1",
         "usedBy": [
           "aider"
         ]
@@ -15143,7 +15136,7 @@
         ]
       },
       "hypothesis": {
-        "latest": "6.173.2",
+        "latest": "6.177.0",
         "usedBy": [
           "claude-code",
           "gptme"
@@ -15195,7 +15188,7 @@
         ]
       },
       "inline-snapshot": {
-        "latest": "0.37.1",
+        "latest": "0.38.0",
         "usedBy": [
           "claude-code",
           "mcp",
@@ -15280,7 +15273,7 @@
         ]
       },
       "jsonpatch": {
-        "latest": "1.48",
+        "latest": "1.49",
         "usedBy": [
           "mistral-vibe"
         ]
@@ -15345,7 +15338,7 @@
         ]
       },
       "litellm": {
-        "latest": "1.113.3",
+        "latest": "1.113.5",
         "usedBy": [
           "aider",
           "openai-agents",
@@ -15407,7 +15400,7 @@
         ]
       },
       "markdown-it-py": {
-        "latest": "4.3.0",
+        "latest": "4.4.0",
         "usedBy": [
           "aider",
           "claude-code"
@@ -15486,7 +15479,7 @@
         ]
       },
       "mistralai": {
-        "latest": "3.11.0",
+        "latest": "3.12.0",
         "usedBy": [
           "mistral-vibe"
         ]
@@ -15581,7 +15574,7 @@
         ]
       },
       "multidict": {
-        "latest": "7.2.1",
+        "latest": "7.3.0",
         "usedBy": [
           "aider"
         ]
@@ -15593,7 +15586,7 @@
         ]
       },
       "mypy": {
-        "latest": "2.4.1",
+        "latest": "2.5.0",
         "usedBy": [
           "claude-code",
           "continue",
@@ -15663,7 +15656,7 @@
         ]
       },
       "openai": {
-        "latest": "3.68.0",
+        "latest": "3.71.0",
         "usedBy": [
           "aider",
           "gptme",
@@ -15733,7 +15726,7 @@
         ]
       },
       "opentelemetry-instrumentation-anthropic": {
-        "latest": "0.64.0",
+        "latest": "0.64.1",
         "usedBy": [
           "gptme"
         ]
@@ -15745,7 +15738,7 @@
         ]
       },
       "opentelemetry-instrumentation-openai": {
-        "latest": "0.64.0",
+        "latest": "0.64.1",
         "usedBy": [
           "gptme"
         ]
@@ -15861,13 +15854,13 @@
         ]
       },
       "pipx": {
-        "latest": "1.21.2",
+        "latest": "1.21.5",
         "usedBy": [
           "swe-agent"
         ]
       },
       "platformdirs": {
-        "latest": "4.14.10",
+        "latest": "4.15.1",
         "usedBy": [
           "aider",
           "gptme"
@@ -15895,7 +15888,7 @@
         ]
       },
       "posthog": {
-        "latest": "8.16.1",
+        "latest": "8.17.7",
         "usedBy": [
           "aider"
         ]
@@ -15910,13 +15903,13 @@
         ]
       },
       "pre-commit-uv": {
-        "latest": "4.4.5",
+        "latest": "4.4.7",
         "usedBy": [
           "mistral-vibe"
         ]
       },
       "prometheus-client": {
-        "latest": "0.26.0",
+        "latest": "0.27.0",
         "usedBy": [
           "gptme"
         ]
@@ -15968,7 +15961,7 @@
         ]
       },
       "publicsuffixlist": {
-        "latest": "1.1.2.20261212",
+        "latest": "1.1.2.20261216",
         "usedBy": [
           "gptme"
         ]
@@ -16102,7 +16095,7 @@
         ]
       },
       "pymdown-extensions": {
-        "latest": "13.1.2",
+        "latest": "14.0",
         "usedBy": [
           "openai-agents"
         ]
@@ -16126,13 +16119,13 @@
         ]
       },
       "pyparsing": {
-        "latest": "3.3.3",
+        "latest": "3.3.4",
         "usedBy": [
           "aider"
         ]
       },
       "pypdf": {
-        "latest": "7.3.1",
+        "latest": "7.4.0",
         "usedBy": [
           "gptme"
         ]
@@ -16207,7 +16200,7 @@
         ]
       },
       "pytest-env": {
-        "latest": "1.10.2",
+        "latest": "1.11.1",
         "usedBy": [
           "aider"
         ]
@@ -16277,7 +16270,7 @@
         ]
       },
       "python-discovery": {
-        "latest": "1.9.12",
+        "latest": "1.9.14",
         "usedBy": [
           "aider"
         ]
@@ -16334,7 +16327,7 @@
         ]
       },
       "pyyaml": {
-        "latest": "6.0.4",
+        "latest": "6.0.5",
         "usedBy": [
           "aider",
           "continue",
@@ -16362,7 +16355,7 @@
         ]
       },
       "redis": {
-        "latest": "8.2.0",
+        "latest": "8.2.1",
         "usedBy": [
           "claude-code",
           "openai-agents"
@@ -16498,7 +16491,7 @@
         ]
       },
       "semver": {
-        "latest": "3.2.1",
+        "latest": "3.2.2",
         "usedBy": [
           "aider"
         ]
@@ -16552,7 +16545,7 @@
         ]
       },
       "simple-parsing": {
-        "latest": "0.1.9",
+        "latest": "0.1.10",
         "usedBy": [
           "swe-agent"
         ]
@@ -16682,7 +16675,7 @@
         ]
       },
       "sse-starlette": {
-        "latest": "3.7.2",
+        "latest": "4.0.1",
         "usedBy": [
           "mistral-vibe"
         ]
@@ -16792,13 +16785,13 @@
         ]
       },
       "tinytag": {
-        "latest": "2.3.2",
+        "latest": "2.3.3",
         "usedBy": [
           "aider"
         ]
       },
       "tokenizers": {
-        "latest": "0.23.3",
+        "latest": "1.0.0",
         "usedBy": [
           "aider"
         ]
@@ -16844,13 +16837,13 @@
         ]
       },
       "tox": {
-        "latest": "4.68.3",
+        "latest": "4.69.1",
         "usedBy": [
           "continue"
         ]
       },
       "tqdm": {
-        "latest": "4.70.1",
+        "latest": "4.70.2",
         "usedBy": [
           "aider"
         ]
@@ -16919,7 +16912,7 @@
         ]
       },
       "twilio": {
-        "latest": "9.14.0",
+        "latest": "9.14.1",
         "usedBy": [
           "openai-agents"
         ]
@@ -16952,13 +16945,13 @@
         ]
       },
       "types-python-dateutil": {
-        "latest": "2.9.0.20261122",
+        "latest": "2.9.0.20261216",
         "usedBy": [
           "continue"
         ]
       },
       "types-pytz": {
-        "latest": "2026.6.0.20261206",
+        "latest": "2026.6.0.20261216",
         "usedBy": [
           "zed"
         ]
@@ -17020,7 +17013,7 @@
         ]
       },
       "urllib3": {
-        "latest": "2.8.0",
+        "latest": "2.8.1",
         "usedBy": [
           "aider",
           "claude-code",
@@ -17037,13 +17030,13 @@
         ]
       },
       "uv": {
-        "latest": "0.13.15",
+        "latest": "0.13.16",
         "usedBy": [
           "aider"
         ]
       },
       "uv_build": {
-        "latest": "0.13.15",
+        "latest": "0.13.16",
         "usedBy": [
           "codex"
         ]
@@ -17055,7 +17048,7 @@
         ]
       },
       "uvicorn": {
-        "latest": "0.56.0",
+        "latest": "0.58.0",
         "usedBy": [
           "mistral-vibe"
         ]
@@ -17067,7 +17060,7 @@
         ]
       },
       "virtualenv": {
-        "latest": "21.17.5",
+        "latest": "21.18.1",
         "usedBy": [
           "aider",
           "mistral-vibe"
@@ -17157,186 +17150,5 @@
       }
     }
   },
-  "errors": [
-    {
-      "package": "npm:yauzl",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/yauzl/latest",
-      "kept": "3.4.0"
-    },
-    {
-      "package": "npm:markdown-it",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/markdown-it/latest",
-      "kept": "15.0.3"
-    },
-    {
-      "package": "npm:fast-deep-equal",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/fast-deep-equal/latest",
-      "kept": "3.1.3"
-    },
-    {
-      "package": "npm:ink-link",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/ink-link/latest",
-      "kept": "5.0.0"
-    },
-    {
-      "package": "npm:saxes",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/saxes/latest",
-      "kept": "6.0.0"
-    },
-    {
-      "package": "npm:@alcalzone/ansi-tokenize",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/@alcalzone%2fansi-tokenize/latest",
-      "kept": "0.4.0"
-    },
-    {
-      "package": "npm:qrcode",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/qrcode/latest",
-      "kept": "1.5.4"
-    },
-    {
-      "package": "npm:opencc-js",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/opencc-js/latest",
-      "kept": "1.4.2"
-    },
-    {
-      "package": "npm:remend",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/remend/latest",
-      "kept": "1.5.2"
-    },
-    {
-      "package": "npm:remark-math",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/remark-math/latest",
-      "kept": "6.0.0"
-    },
-    {
-      "package": "npm:p-limit",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/p-limit/latest",
-      "kept": "7.3.3"
-    },
-    {
-      "package": "npm:qrcode-terminal",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/qrcode-terminal/latest",
-      "kept": "0.12.0"
-    },
-    {
-      "package": "npm:@opentui/react",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/@opentui%2freact/latest",
-      "kept": "0.9.17"
-    },
-    {
-      "package": "npm:@babel/runtime",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/@babel%2fruntime/latest",
-      "kept": "8.1.7"
-    },
-    {
-      "package": "npm:@testing-library/react",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/@testing-library%2freact/latest",
-      "kept": "16.3.3"
-    },
-    {
-      "package": "npm:@types/dotenv",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/@types%2fdotenv/latest",
-      "kept": "8.2.3"
-    },
-    {
-      "package": "npm:@types/archiver",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/@types%2farchiver/latest",
-      "kept": "8.0.0"
-    },
-    {
-      "package": "npm:@types/markdown-it",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/@types%2fmarkdown-it/latest",
-      "kept": "14.2.0"
-    },
-    {
-      "package": "npm:@types/qrcode-terminal",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/@types%2fqrcode-terminal/latest",
-      "kept": "0.12.2"
-    },
-    {
-      "package": "npm:@types/qrcode",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/@types%2fqrcode/latest",
-      "kept": "1.5.6"
-    },
-    {
-      "package": "npm:archiver",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/archiver/latest",
-      "kept": "8.0.0"
-    },
-    {
-      "package": "npm:@types/yauzl",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/@types%2fyauzl/latest",
-      "kept": "3.4.0"
-    },
-    {
-      "package": "npm:ink-testing-library",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/ink-testing-library/latest",
-      "kept": "4.0.0"
-    },
-    {
-      "package": "npm:pretty-format",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/pretty-format/latest",
-      "kept": "30.5.1"
-    },
-    {
-      "package": "npm:@teddyzhu/clipboard",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/@teddyzhu%2fclipboard/latest",
-      "kept": "0.0.12"
-    },
-    {
-      "package": "npm:@teddyzhu/clipboard-linux-arm64-gnu",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/@teddyzhu%2fclipboard-linux-arm64-gnu/latest",
-      "kept": "0.0.12"
-    },
-    {
-      "package": "npm:@teddyzhu/clipboard-darwin-arm64",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/@teddyzhu%2fclipboard-darwin-arm64/latest",
-      "kept": "0.0.12"
-    },
-    {
-      "package": "npm:@teddyzhu/clipboard-darwin-x64",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/@teddyzhu%2fclipboard-darwin-x64/latest",
-      "kept": "0.0.12"
-    },
-    {
-      "package": "npm:@teddyzhu/clipboard-linux-x64-gnu",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/@teddyzhu%2fclipboard-linux-x64-gnu/latest",
-      "kept": "0.0.12"
-    },
-    {
-      "package": "npm:@teddyzhu/clipboard-win32-arm64-msvc",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/@teddyzhu%2fclipboard-win32-arm64-msvc/latest",
-      "kept": "0.0.12"
-    },
-    {
-      "package": "npm:@opentelemetry/instrumentation-undici",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/@opentelemetry%2finstrumentation-undici/latest",
-      "kept": "0.36.1"
-    },
-    {
-      "package": "npm:@teddyzhu/clipboard-win32-x64-msvc",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/@teddyzhu%2fclipboard-win32-x64-msvc/latest",
-      "kept": "0.0.12"
-    },
-    {
-      "package": "npm:acorn-walk",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/acorn-walk/latest",
-      "kept": "8.3.5"
-    },
-    {
-      "package": "npm:async-mutex",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/async-mutex/latest",
-      "kept": "0.5.0"
-    },
-    {
-      "package": "npm:chardet",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/chardet/latest",
-      "kept": "2.2.0"
-    },
-    {
-      "package": "npm:jsonrepair",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/jsonrepair/latest",
-      "kept": "3.15.0"
-    }
-  ]
+  "errors": []
 }
