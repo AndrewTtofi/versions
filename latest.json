@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T12:38:09.421Z",
+  "generatedAt": "2026-12-25T12:23:33.276Z",
   "tools": {
     "claude-code": {
       "name": "Claude Code",
@@ -86,7 +86,7 @@
       "install": "npm install -g @charmland/crush",
       "packages": {
         "npm": {
-          "@charmland/crush": "1.1.0"
+          "@charmland/crush": "1.2.1"
         }
       },
       "manifests": 1
@@ -176,7 +176,7 @@
       "install": "npm install -g @sourcegraph/amp",
       "packages": {
         "npm": {
-          "@sourcegraph/amp": "0.0.1798099239-g83542b"
+          "@sourcegraph/amp": "0.0.1798185640-g7ad30a"
         }
       },
       "manifests": 0
@@ -198,7 +198,7 @@
       "install": "npm install -g droid",
       "packages": {
         "npm": {
-          "droid": "1.41.0"
+          "droid": "1.42.0"
         }
       },
       "manifests": 0
@@ -220,7 +220,7 @@
       "install": "npm install -g @tencent-ai/codebuddy-code",
       "packages": {
         "npm": {
-          "@tencent-ai/codebuddy-code": "2.191.6"
+          "@tencent-ai/codebuddy-code": "2.191.9"
         }
       },
       "manifests": 0
@@ -231,7 +231,7 @@
       "install": "npm install -g @letta-ai/letta-code",
       "packages": {
         "npm": {
-          "@letta-ai/letta-code": "0.34.120"
+          "@letta-ai/letta-code": "0.34.121"
         }
       },
       "manifests": 2
@@ -276,7 +276,7 @@
       "install": "pipx install gptme",
       "packages": {
         "pypi": {
-          "gptme": "0.40.0"
+          "gptme": "0.40.1"
         }
       },
       "manifests": 8
@@ -456,7 +456,7 @@
         ]
       },
       "async-compression": {
-        "latest": "0.4.54",
+        "latest": "0.4.55",
         "usedBy": [
           "zed"
         ]
@@ -786,7 +786,7 @@
         ]
       },
       "cc": {
-        "latest": "1.15.0",
+        "latest": "1.16.0",
         "usedBy": [
           "codex",
           "mistral-vibe"
@@ -875,7 +875,7 @@
         ]
       },
       "clipboard-win": {
-        "latest": "5.5.0",
+        "latest": "5.5.1",
         "usedBy": [
           "codex"
         ]
@@ -1668,7 +1668,7 @@
         ]
       },
       "inventory": {
-        "latest": "0.3.27",
+        "latest": "0.3.29",
         "usedBy": [
           "codex",
           "zed"
@@ -1712,7 +1712,7 @@
         ]
       },
       "js-sys": {
-        "latest": "0.3.107",
+        "latest": "0.3.108",
         "usedBy": [
           "goose",
           "opencode",
@@ -1768,7 +1768,7 @@
         ]
       },
       "keyring-core": {
-        "latest": "1.1.0",
+        "latest": "1.1.1",
         "usedBy": [
           "mistral-vibe"
         ]
@@ -2337,7 +2337,7 @@
         ]
       },
       "pastey": {
-        "latest": "0.2.3",
+        "latest": "0.2.4",
         "usedBy": [
           "goose"
         ]
@@ -2752,7 +2752,7 @@
         ]
       },
       "rpassword": {
-        "latest": "7.5.5",
+        "latest": "8.0.0",
         "usedBy": [
           "zed"
         ]
@@ -3136,7 +3136,7 @@
         ]
       },
       "smallvec": {
-        "latest": "1.16.7",
+        "latest": "2.0.0",
         "usedBy": [
           "zed"
         ]
@@ -3497,7 +3497,7 @@
         ]
       },
       "tokenizers": {
-        "latest": "1.0.0",
+        "latest": "1.0.1",
         "usedBy": [
           "goose"
         ]
@@ -3712,7 +3712,7 @@
         ]
       },
       "tree-sitter-c-sharp": {
-        "latest": "0.25.0",
+        "latest": "0.25.1",
         "usedBy": [
           "opencode"
         ]
@@ -4153,21 +4153,21 @@
         ]
       },
       "wasm-bindgen": {
-        "latest": "0.2.130",
+        "latest": "0.2.131",
         "usedBy": [
           "opencode",
           "zed"
         ]
       },
       "wasm-bindgen-futures": {
-        "latest": "0.4.80",
+        "latest": "0.4.81",
         "usedBy": [
           "goose",
           "opencode"
         ]
       },
       "wasm-bindgen-test": {
-        "latest": "0.3.80",
+        "latest": "0.3.81",
         "usedBy": [
           "goose"
         ]
@@ -4203,7 +4203,7 @@
         ]
       },
       "web-sys": {
-        "latest": "0.3.107",
+        "latest": "0.3.108",
         "usedBy": [
           "opencode",
           "zed"
@@ -4426,7 +4426,7 @@
         ]
       },
       "charm.land/catwalk/v3": {
-        "latest": "v3.14.5",
+        "latest": "v3.14.6",
         "usedBy": [
           "crush"
         ]
@@ -4846,7 +4846,7 @@
         ]
       },
       "github.com/dlclark/regexp2/v2": {
-        "latest": "v2.16.1",
+        "latest": "v2.16.2",
         "usedBy": [
           "crush"
         ]
@@ -5319,6 +5319,18 @@
           "crush"
         ]
       },
+      "github.com/srwiley/oksvg": {
+        "latest": "v0.1.0",
+        "usedBy": [
+          "crush"
+        ]
+      },
+      "github.com/srwiley/rasterx": {
+        "latest": "v0.0.0-20261128054241-78f2104be592",
+        "usedBy": [
+          "crush"
+        ]
+      },
       "github.com/standard-webhooks/standard-webhooks/libraries": {
         "latest": "v1.4.2",
         "usedBy": [
@@ -5602,7 +5614,7 @@
         ]
       },
       "modernc.org/libc": {
-        "latest": "v1.83.4",
+        "latest": "v1.83.5",
         "usedBy": [
           "crush"
         ]
@@ -5836,7 +5848,7 @@
         ]
       },
       "@ampcode/cli": {
-        "latest": "0.0.1798012850-g854f0b",
+        "latest": "0.0.1798185640-g7ad30a",
         "usedBy": [
           "amp"
         ]
@@ -6004,7 +6016,7 @@
         ]
       },
       "@blaxel/core": {
-        "latest": "0.3.49",
+        "latest": "0.3.50",
         "usedBy": [
           "openai-agents"
         ]
@@ -6114,7 +6126,7 @@
         ]
       },
       "@cloudflare/workers-types": {
-        "latest": "5.20261217.1",
+        "latest": "5.20261223.1",
         "usedBy": [
           "claude-code",
           "codex",
@@ -6715,7 +6727,7 @@
         ]
       },
       "@hono/node-server": {
-        "latest": "2.1.13",
+        "latest": "2.2.0",
         "usedBy": [
           "gemini-cli",
           "qwen-code"
@@ -6734,7 +6746,7 @@
         ]
       },
       "@hookform/resolvers": {
-        "latest": "7.0.27",
+        "latest": "7.0.29",
         "usedBy": [
           "gptme"
         ]
@@ -6801,7 +6813,7 @@
         ]
       },
       "@isaacs/nonrecursive-glob-match": {
-        "latest": "1.1.10",
+        "latest": "1.1.11",
         "usedBy": [
           "gemini-cli"
         ]
@@ -6868,7 +6880,7 @@
         ]
       },
       "@letta-ai/letta-agent-sdk": {
-        "latest": "0.8.111",
+        "latest": "0.8.115",
         "usedBy": [
           "letta-code"
         ]
@@ -7209,7 +7221,7 @@
         ]
       },
       "@openapitools/openapi-generator-cli": {
-        "latest": "2.44.1",
+        "latest": "2.45.0",
         "usedBy": [
           "continue"
         ]
@@ -8410,7 +8422,7 @@
         ]
       },
       "@tanstack/react-table": {
-        "latest": "9.3.7",
+        "latest": "9.3.8",
         "usedBy": [
           "qwen-code"
         ]
@@ -9528,7 +9540,7 @@
         ]
       },
       "@vitest/eslint-plugin": {
-        "latest": "1.6.28",
+        "latest": "1.6.29",
         "usedBy": [
           "gemini-cli",
           "qwen-code"
@@ -9774,7 +9786,7 @@
         ]
       },
       "@zip.js/zip.js": {
-        "latest": "2.28.0",
+        "latest": "2.28.2",
         "usedBy": [
           "kilo-code"
         ]
@@ -9980,7 +9992,7 @@
         ]
       },
       "basic-ftp": {
-        "latest": "6.2.7",
+        "latest": "6.2.8",
         "usedBy": [
           "gemini-cli"
         ]
@@ -10085,7 +10097,7 @@
         ]
       },
       "chardet": {
-        "latest": "2.2.1",
+        "latest": "2.2.2",
         "usedBy": [
           "kilo-code",
           "qwen-code"
@@ -10132,7 +10144,7 @@
         ]
       },
       "chromium-bidi": {
-        "latest": "162.0.8234-0",
+        "latest": "162.0.8238-0",
         "usedBy": [
           "kilo-code"
         ]
@@ -10738,7 +10750,7 @@
         ]
       },
       "eslint-plugin-jsdoc": {
-        "latest": "65.9.3",
+        "latest": "65.10.0",
         "usedBy": [
           "github-copilot"
         ]
@@ -11074,7 +11086,7 @@
         ]
       },
       "glob": {
-        "latest": "15.0.10",
+        "latest": "15.0.12",
         "usedBy": [
           "cline",
           "continue",
@@ -11318,7 +11330,7 @@
         ]
       },
       "i18next": {
-        "latest": "27.2.16",
+        "latest": "27.2.17",
         "usedBy": [
           "openhands"
         ]
@@ -11794,7 +11806,7 @@
         ]
       },
       "mailparser": {
-        "latest": "3.15.9",
+        "latest": "3.15.12",
         "usedBy": [
           "qwen-code"
         ]
@@ -11894,7 +11906,7 @@
         ]
       },
       "minimatch": {
-        "latest": "11.0.22",
+        "latest": "11.0.23",
         "usedBy": [
           "claude-code",
           "cline",
@@ -11923,7 +11935,7 @@
         ]
       },
       "mint": {
-        "latest": "4.3.205",
+        "latest": "4.3.206",
         "usedBy": [
           "acp"
         ]
@@ -11936,7 +11948,7 @@
         ]
       },
       "mobilewright": {
-        "latest": "1.3.0",
+        "latest": "1.4.0",
         "usedBy": [
           "qwen-code"
         ]
@@ -12162,7 +12174,7 @@
         ]
       },
       "nodemailer": {
-        "latest": "11.1.0",
+        "latest": "11.2.0",
         "usedBy": [
           "qwen-code"
         ]
@@ -12714,7 +12726,7 @@
         ]
       },
       "quickjs-wasi": {
-        "latest": "3.10.0",
+        "latest": "3.11.0",
         "usedBy": [
           "qwen-code"
         ]
@@ -12854,7 +12866,7 @@
         ]
       },
       "react-redux": {
-        "latest": "9.3.2",
+        "latest": "9.3.3",
         "usedBy": [
           "continue"
         ]
@@ -12867,7 +12879,7 @@
         ]
       },
       "react-resizable-panels": {
-        "latest": "4.28.0",
+        "latest": "4.28.1",
         "usedBy": [
           "gptme",
           "qwen-code"
@@ -13065,7 +13077,7 @@
         ]
       },
       "remark-cjk-friendly": {
-        "latest": "2.3.5",
+        "latest": "2.3.6",
         "usedBy": [
           "qwen-code"
         ]
@@ -13239,13 +13251,13 @@
         ]
       },
       "seroval": {
-        "latest": "1.9.6",
+        "latest": "1.9.9",
         "usedBy": [
           "kilo-code"
         ]
       },
       "seroval-plugins": {
-        "latest": "1.9.1",
+        "latest": "1.9.2",
         "usedBy": [
           "kilo-code"
         ]
@@ -13546,7 +13558,7 @@
         ]
       },
       "systeminformation": {
-        "latest": "6.3.2",
+        "latest": "6.4.0",
         "usedBy": [
           "continue",
           "gemini-cli"
@@ -13597,7 +13609,7 @@
         ]
       },
       "tar": {
-        "latest": "8.2.0",
+        "latest": "8.2.1",
         "usedBy": [
           "cline",
           "continue",
@@ -13903,7 +13915,7 @@
         ]
       },
       "ultracite": {
-        "latest": "8.4.1",
+        "latest": "8.4.2",
         "usedBy": [
           "codex"
         ]
@@ -14181,14 +14193,14 @@
         ]
       },
       "webpack": {
-        "latest": "5.114.3",
+        "latest": "5.114.4",
         "usedBy": [
           "claude-code",
           "codex"
         ]
       },
       "webpack-cli": {
-        "latest": "7.3.3",
+        "latest": "8.0.0",
         "usedBy": [
           "claude-code",
           "codex"
@@ -14904,7 +14916,7 @@
         ]
       },
       "ghapi": {
-        "latest": "2.1.12",
+        "latest": "2.1.13",
         "usedBy": [
           "swe-agent"
         ]
@@ -15175,7 +15187,7 @@
         ]
       },
       "hypothesis": {
-        "latest": "6.177.5",
+        "latest": "6.179.0",
         "usedBy": [
           "claude-code",
           "gptme"
@@ -15384,7 +15396,7 @@
         ]
       },
       "litellm": {
-        "latest": "1.115.0",
+        "latest": "1.115.1",
         "usedBy": [
           "aider",
           "openai-agents",
@@ -15446,7 +15458,7 @@
         ]
       },
       "markdown": {
-        "latest": "3.11.4",
+        "latest": "3.11.5",
         "usedBy": [
           "mcp"
         ]
@@ -16479,7 +16491,7 @@
         ]
       },
       "rpds-py": {
-        "latest": "2026.9.1",
+        "latest": "2026.12.2",
         "usedBy": [
           "aider",
           "mistral-vibe"
@@ -16839,7 +16851,7 @@
         ]
       },
       "tokenizers": {
-        "latest": "1.0.0",
+        "latest": "1.0.1",
         "usedBy": [
           "aider"
         ]
@@ -16919,7 +16931,7 @@
         ]
       },
       "tree-sitter-c-sharp": {
-        "latest": "0.25.0",
+        "latest": "0.25.1",
         "usedBy": [
           "aider"
         ]
@@ -17202,184 +17214,184 @@
   },
   "errors": [
     {
-      "package": "npm:why-is-node-running",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/why-is-node-running/latest",
-      "kept": "3.2.3"
+      "package": "npm:isbot",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/isbot/latest",
+      "kept": "5.2.6"
     },
     {
-      "package": "npm:@octokit/webhooks-types",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/@octokit%2fwebhooks-types/latest",
-      "kept": "7.6.1"
+      "package": "npm:react-aria-components",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/react-aria-components/latest",
+      "kept": "1.23.0"
     },
     {
-      "package": "npm:chromium-bidi",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/chromium-bidi/latest",
-      "kept": "162.0.8234-0"
+      "package": "npm:qrcode-generator",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/qrcode-generator/latest",
+      "kept": "2.0.4"
     },
     {
-      "package": "npm:friendly-words",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/friendly-words/latest",
-      "kept": "1.3.1"
+      "package": "npm:react-i18next",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/react-i18next/latest",
+      "kept": "18.0.4"
     },
     {
-      "package": "npm:@xterm/addon-web-links",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/@xterm%2faddon-web-links/latest",
-      "kept": "0.12.0"
-    },
-    {
-      "package": "npm:@effect/language-service",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/@effect%2flanguage-service/latest",
-      "kept": "0.87.5"
-    },
-    {
-      "package": "npm:@actions/github",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/@actions%2fgithub/latest",
-      "kept": "9.1.1"
-    },
-    {
-      "package": "npm:@actions/core",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/@actions%2fcore/latest",
-      "kept": "3.0.1"
-    },
-    {
-      "package": "npm:@gitlab/gitlab-ai-provider",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/@gitlab%2fgitlab-ai-provider/latest",
-      "kept": "4.1.0"
-    },
-    {
-      "package": "npm:@octokit/graphql",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/@octokit%2fgraphql/latest",
-      "kept": "9.0.6"
-    },
-    {
-      "package": "npm:@secretlint/core",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/@secretlint%2fcore/latest",
-      "kept": "15.1.0"
-    },
-    {
-      "package": "npm:@gitlab/opencode-gitlab-auth",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/@gitlab%2fopencode-gitlab-auth/latest",
-      "kept": "1.3.3"
-    },
-    {
-      "package": "npm:@secretlint/secretlint-rule-preset-recommend",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/@secretlint%2fsecretlint-rule-preset-recommend/latest",
-      "kept": "13.1.0"
-    },
-    {
-      "package": "npm:@zip.js/zip.js",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/@zip.js%2fzip.js/latest",
-      "kept": "2.28.0"
-    },
-    {
-      "package": "npm:@solid-primitives/scheduled",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/@solid-primitives%2fscheduled/latest",
+      "package": "npm:mdast-util-from-markdown",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/mdast-util-from-markdown/latest",
       "kept": "2.1.0"
     },
     {
-      "package": "npm:bonjour-service",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/bonjour-service/latest",
-      "kept": "1.4.4"
+      "package": "npm:react-aria",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/react-aria/latest",
+      "kept": "3.54.0"
     },
     {
-      "package": "npm:cli-sound",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/cli-sound/latest",
-      "kept": "1.1.3"
+      "package": "npm:sirv",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/sirv/latest",
+      "kept": "3.0.2"
     },
     {
-      "package": "npm:decimal.js",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/decimal.js/latest",
-      "kept": "10.6.0"
+      "package": "npm:tailwind-scrollbar",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/tailwind-scrollbar/latest",
+      "kept": "4.0.2"
     },
     {
-      "package": "npm:opencode-gitlab-auth",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/opencode-gitlab-auth/latest",
-      "kept": "3.0.0"
+      "package": "npm:zustand",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/zustand/latest",
+      "kept": "5.1.1"
     },
     {
-      "package": "npm:tree-sitter-powershell",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/tree-sitter-powershell/latest",
-      "kept": "0.26.6"
+      "package": "npm:winston-daily-rotate-file",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/winston-daily-rotate-file/latest",
+      "kept": "5.0.0"
     },
     {
-      "package": "npm:opencode-poe-auth",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/opencode-poe-auth/latest",
-      "kept": "0.0.6"
+      "package": "npm:@shadcn/lint",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/@shadcn%2flint/latest",
+      "kept": "0.2.5"
     },
     {
-      "package": "npm:ripgrep",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/ripgrep/latest",
+      "package": "npm:@react-router/dev",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/@react-router%2fdev/latest",
+      "kept": "8.5.5"
+    },
+    {
+      "package": "npm:@stryker-mutator/core",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/@stryker-mutator%2fcore/latest",
+      "kept": "10.2.0"
+    },
+    {
+      "package": "npm:@tailwindcss/node",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/@tailwindcss%2fnode/latest",
+      "kept": "4.3.5"
+    },
+    {
+      "package": "npm:@stryker-mutator/vitest-runner",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/@stryker-mutator%2fvitest-runner/latest",
+      "kept": "10.2.0"
+    },
+    {
+      "package": "npm:@vercel/react-router",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/@vercel%2freact-router/latest",
+      "kept": "1.3.12"
+    },
+    {
+      "package": "npm:eslint-parser-oxc",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/eslint-parser-oxc/latest",
+      "kept": "0.1.1"
+    },
+    {
+      "package": "npm:eslint-plugin-i18next",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/eslint-plugin-i18next/latest",
+      "kept": "6.1.5"
+    },
+    {
+      "package": "npm:eslint-plugin-jsx-a11y",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/eslint-plugin-jsx-a11y/latest",
+      "kept": "6.10.2"
+    },
+    {
+      "package": "npm:eslint-plugin-import-x",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/eslint-plugin-import-x/latest",
+      "kept": "4.20.4"
+    },
+    {
+      "package": "npm:eslint-plugin-prettier",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/eslint-plugin-prettier/latest",
+      "kept": "5.5.7"
+    },
+    {
+      "package": "npm:oxlint-plugin-query",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/oxlint-plugin-query/latest",
+      "kept": "0.3.0"
+    },
+    {
+      "package": "npm:oxlint-tsgolint",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/oxlint-tsgolint/latest",
+      "kept": "7.1.2000"
+    },
+    {
+      "package": "npm:png2icons",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/png2icons/latest",
+      "kept": "2.0.1"
+    },
+    {
+      "package": "npm:@microsoft/tiktokenizer",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/@microsoft%2ftiktokenizer/latest",
+      "kept": "1.0.10"
+    },
+    {
+      "package": "npm:postcss-prefix-selector",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/postcss-prefix-selector/latest",
+      "kept": "2.3.0"
+    },
+    {
+      "package": "npm:vite-plugin-svgr",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/vite-plugin-svgr/latest",
+      "kept": "5.2.0"
+    },
+    {
+      "package": "npm:@sinclair/typebox",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/@sinclair%2ftypebox/latest",
+      "kept": "0.34.52"
+    },
+    {
+      "package": "npm:@vscode/l10n",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/@vscode%2fl10n/latest",
+      "kept": "0.0.18"
+    },
+    {
+      "package": "npm:@vscode/copilot-api",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/@vscode%2fcopilot-api/latest",
+      "kept": "0.5.2"
+    },
+    {
+      "package": "npm:@vscode/prompt-tsx",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/@vscode%2fprompt-tsx/latest",
+      "kept": "0.4.0-alpha.9"
+    },
+    {
+      "package": "npm:@vscode/tree-sitter-wasm",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/@vscode%2ftree-sitter-wasm/latest",
       "kept": "0.3.1"
     },
     {
-      "package": "npm:tree-sitter-zsh",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/tree-sitter-zsh/latest",
-      "kept": "0.64.3"
+      "package": "npm:applicationinsights",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/applicationinsights/latest",
+      "kept": "3.17.1"
     },
     {
-      "package": "npm:vscode-jsonrpc",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/vscode-jsonrpc/latest",
-      "kept": "10.0.2"
+      "package": "npm:vscode-languageserver-protocol",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/vscode-languageserver-protocol/latest",
+      "kept": "3.18.7"
     },
     {
-      "package": "npm:@solid-primitives/bounds",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/@solid-primitives%2fbounds/latest",
-      "kept": "1.0.1"
+      "package": "npm:@octokit/types",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/@octokit%2ftypes/latest",
+      "kept": "19.0.0"
     },
     {
-      "package": "npm:@storybook/addon-onboarding",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/@storybook%2faddon-onboarding/latest",
-      "kept": "11.1.0"
-    },
-    {
-      "package": "npm:@storybook/addon-links",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/@storybook%2faddon-links/latest",
-      "kept": "11.1.0"
-    },
-    {
-      "package": "npm:@storybook/addon-vitest",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/@storybook%2faddon-vitest/latest",
-      "kept": "11.1.0"
-    },
-    {
-      "package": "npm:morphdom",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/morphdom/latest",
-      "kept": "2.7.8"
-    },
-    {
-      "package": "npm:@types/katex",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/@types%2fkatex/latest",
-      "kept": "0.16.8"
-    },
-    {
-      "package": "npm:@ampcode/cli",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/@ampcode%2fcli/latest",
-      "kept": "0.0.1798012850-g854f0b"
-    },
-    {
-      "package": "npm:@cursor/sdk",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/@cursor%2fsdk/latest",
-      "kept": "1.7.0"
-    },
-    {
-      "package": "npm:@letta-ai/letta-agent-sdk",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/@letta-ai%2fletta-agent-sdk/latest",
-      "kept": "0.8.111"
-    },
-    {
-      "package": "npm:@openai/agents-core",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/@openai%2fagents-core/latest",
-      "kept": "0.25.0"
-    },
-    {
-      "package": "npm:@earendil-works/pi-ai",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/@earendil-works%2fpi-ai/latest",
-      "kept": "1.11.0"
-    },
-    {
-      "package": "npm:@letta-ai/letta-client",
-      "error": "429 Too Many Requests for https://registry.npmjs.org/@letta-ai%2fletta-client/latest",
-      "kept": "1.12.1"
+      "package": "npm:vscode-languageserver-textdocument",
+      "error": "429 Too Many Requests for https://registry.npmjs.org/vscode-languageserver-textdocument/latest",
+      "kept": "1.0.16"
     }
   ]
 }
